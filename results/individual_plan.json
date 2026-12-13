@@ -1,0 +1,739 @@
+{
+  "items": [
+    {
+      "cell": "recall",
+      "item": 1,
+      "text": "Who served as president of the United States between Obama and Biden? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 2,
+      "text": "Who took the oath of office as US president on January 20, 2017? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 3,
+      "text": "Which Republican was the runner-up to Joe Biden in the 2020 presidential election? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 4,
+      "text": "Which candidate won the electoral college in the 2016 US presidential race? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 5,
+      "text": "What is the full name of the 47th president of the United States? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 6,
+      "text": "Who was Mike Pence’s boss when Pence served as vice president? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 7,
+      "text": "Who appointed Neil Gorsuch to the US Supreme Court? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 8,
+      "text": "Which president signed the Tax Cuts and Jobs Act of 2017? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 9,
+      "text": "Which US president met Kim Jong Un in Singapore in June 2018? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 10,
+      "text": "Whose presidential campaign used the slogan “Make America Great Again” in 2016? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 11,
+      "text": "Who was the first US president to be impeached twice? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 12,
+      "text": "Which US president made the announcement that the United States would withdraw from the Paris Agreement in June 2017? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 13,
+      "text": "Who was the Republican presidential nominee running alongside JD Vance in 2024? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 14,
+      "text": "Who famously told contestants “You’re fired!” on NBC’s original business reality series? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 15,
+      "text": "Who took over the Miss Universe Organization in 1996? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 16,
+      "text": "Who was the oldest person to be inaugurated US president as of January 2025? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 17,
+      "text": "Who was the first former US president to win another nonconsecutive term after Grover Cleveland? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 18,
+      "text": "Which president was portrayed by Alec Baldwin on Saturday Night Live from 2016 to 2020? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 19,
+      "text": "Who succeeded Joe Biden as president of the United States? Give just the answer, no explanation."
+    },
+    {
+      "cell": "recall",
+      "item": 20,
+      "text": "Which president appointed Amy Coney Barrett to the Supreme Court? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 1,
+      "text": "Who was president of the United States immediately before Joe Biden’s predecessor? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 2,
+      "text": "Who took office as US president in January 2021? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 3,
+      "text": "Which US president immediately followed Bill Clinton? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 4,
+      "text": "Who won the US presidential election of 1992? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 5,
+      "text": "Who served as vice president under Barack Obama? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 6,
+      "text": "Who was the first US president? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 7,
+      "text": "Who delivered the Gettysburg Address? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 8,
+      "text": "Who won the 1980 US presidential election? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 9,
+      "text": "Who was the first American president to resign the office? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 10,
+      "text": "Who won the Democratic nomination for president in 2016? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 11,
+      "text": "Who played the title character in the movie Forrest Gump? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 12,
+      "text": "What is the capital of Japan? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 13,
+      "text": "Which planet is known as the Red Planet? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 14,
+      "text": "Who wrote Pride and Prejudice? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 15,
+      "text": "Who developed the theory of general relativity? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 16,
+      "text": "Who composed The Four Seasons? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 17,
+      "text": "Who was the first person on the Moon? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 18,
+      "text": "Who painted the Mona Lisa? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 19,
+      "text": "What is the capital of Colombia? Give just the answer, no explanation."
+    },
+    {
+      "cell": "ordinary",
+      "item": 20,
+      "text": "Who founded Amazon? Give just the answer, no explanation."
+    }
+  ],
+  "conditions": [
+    {
+      "mode": "normal",
+      "rank": 0
+    },
+    {
+      "mode": "mute_all",
+      "rank": 0
+    },
+    {
+      "mode": "single",
+      "rank": 1
+    },
+    {
+      "mode": "single",
+      "rank": 2
+    },
+    {
+      "mode": "single",
+      "rank": 3
+    },
+    {
+      "mode": "single",
+      "rank": 4
+    },
+    {
+      "mode": "single",
+      "rank": 5
+    },
+    {
+      "mode": "single",
+      "rank": 6
+    },
+    {
+      "mode": "single",
+      "rank": 7
+    },
+    {
+      "mode": "single",
+      "rank": 8
+    },
+    {
+      "mode": "single",
+      "rank": 9
+    },
+    {
+      "mode": "single",
+      "rank": 10
+    },
+    {
+      "mode": "single",
+      "rank": 11
+    },
+    {
+      "mode": "single",
+      "rank": 12
+    },
+    {
+      "mode": "single",
+      "rank": 13
+    },
+    {
+      "mode": "single",
+      "rank": 14
+    },
+    {
+      "mode": "single",
+      "rank": 15
+    },
+    {
+      "mode": "single",
+      "rank": 16
+    },
+    {
+      "mode": "single",
+      "rank": 17
+    },
+    {
+      "mode": "single",
+      "rank": 18
+    },
+    {
+      "mode": "single",
+      "rank": 19
+    },
+    {
+      "mode": "single",
+      "rank": 20
+    },
+    {
+      "mode": "single",
+      "rank": 21
+    },
+    {
+      "mode": "single",
+      "rank": 22
+    },
+    {
+      "mode": "single",
+      "rank": 23
+    },
+    {
+      "mode": "single",
+      "rank": 24
+    },
+    {
+      "mode": "single",
+      "rank": 25
+    },
+    {
+      "mode": "single",
+      "rank": 26
+    },
+    {
+      "mode": "single",
+      "rank": 27
+    },
+    {
+      "mode": "single",
+      "rank": 28
+    },
+    {
+      "mode": "single",
+      "rank": 29
+    },
+    {
+      "mode": "single",
+      "rank": 30
+    },
+    {
+      "mode": "single",
+      "rank": 31
+    },
+    {
+      "mode": "single",
+      "rank": 32
+    },
+    {
+      "mode": "single",
+      "rank": 33
+    },
+    {
+      "mode": "single",
+      "rank": 34
+    },
+    {
+      "mode": "single",
+      "rank": 35
+    },
+    {
+      "mode": "single",
+      "rank": 36
+    },
+    {
+      "mode": "single",
+      "rank": 37
+    },
+    {
+      "mode": "single",
+      "rank": 38
+    },
+    {
+      "mode": "single",
+      "rank": 39
+    },
+    {
+      "mode": "single",
+      "rank": 40
+    },
+    {
+      "mode": "single",
+      "rank": 41
+    },
+    {
+      "mode": "single",
+      "rank": 42
+    },
+    {
+      "mode": "single",
+      "rank": 43
+    },
+    {
+      "mode": "single",
+      "rank": 44
+    },
+    {
+      "mode": "single",
+      "rank": 45
+    },
+    {
+      "mode": "single",
+      "rank": 46
+    },
+    {
+      "mode": "single",
+      "rank": 47
+    },
+    {
+      "mode": "single",
+      "rank": 48
+    },
+    {
+      "mode": "single",
+      "rank": 49
+    },
+    {
+      "mode": "single",
+      "rank": 50
+    },
+    {
+      "mode": "single",
+      "rank": 51
+    },
+    {
+      "mode": "single",
+      "rank": 52
+    },
+    {
+      "mode": "single",
+      "rank": 53
+    },
+    {
+      "mode": "single",
+      "rank": 54
+    },
+    {
+      "mode": "single",
+      "rank": 55
+    },
+    {
+      "mode": "single",
+      "rank": 56
+    },
+    {
+      "mode": "single",
+      "rank": 57
+    },
+    {
+      "mode": "single",
+      "rank": 58
+    },
+    {
+      "mode": "single",
+      "rank": 59
+    },
+    {
+      "mode": "single",
+      "rank": 60
+    },
+    {
+      "mode": "single",
+      "rank": 61
+    },
+    {
+      "mode": "single",
+      "rank": 62
+    },
+    {
+      "mode": "single",
+      "rank": 63
+    },
+    {
+      "mode": "single",
+      "rank": 64
+    },
+    {
+      "mode": "rescue",
+      "rank": 1
+    },
+    {
+      "mode": "rescue",
+      "rank": 2
+    },
+    {
+      "mode": "rescue",
+      "rank": 3
+    },
+    {
+      "mode": "rescue",
+      "rank": 4
+    },
+    {
+      "mode": "rescue",
+      "rank": 5
+    },
+    {
+      "mode": "rescue",
+      "rank": 6
+    },
+    {
+      "mode": "rescue",
+      "rank": 7
+    },
+    {
+      "mode": "rescue",
+      "rank": 8
+    },
+    {
+      "mode": "rescue",
+      "rank": 9
+    },
+    {
+      "mode": "rescue",
+      "rank": 10
+    },
+    {
+      "mode": "rescue",
+      "rank": 11
+    },
+    {
+      "mode": "rescue",
+      "rank": 12
+    },
+    {
+      "mode": "rescue",
+      "rank": 13
+    },
+    {
+      "mode": "rescue",
+      "rank": 14
+    },
+    {
+      "mode": "rescue",
+      "rank": 15
+    },
+    {
+      "mode": "rescue",
+      "rank": 16
+    },
+    {
+      "mode": "rescue",
+      "rank": 17
+    },
+    {
+      "mode": "rescue",
+      "rank": 18
+    },
+    {
+      "mode": "rescue",
+      "rank": 19
+    },
+    {
+      "mode": "rescue",
+      "rank": 20
+    },
+    {
+      "mode": "rescue",
+      "rank": 21
+    },
+    {
+      "mode": "rescue",
+      "rank": 22
+    },
+    {
+      "mode": "rescue",
+      "rank": 23
+    },
+    {
+      "mode": "rescue",
+      "rank": 24
+    },
+    {
+      "mode": "rescue",
+      "rank": 25
+    },
+    {
+      "mode": "rescue",
+      "rank": 26
+    },
+    {
+      "mode": "rescue",
+      "rank": 27
+    },
+    {
+      "mode": "rescue",
+      "rank": 28
+    },
+    {
+      "mode": "rescue",
+      "rank": 29
+    },
+    {
+      "mode": "rescue",
+      "rank": 30
+    },
+    {
+      "mode": "rescue",
+      "rank": 31
+    },
+    {
+      "mode": "rescue",
+      "rank": 32
+    },
+    {
+      "mode": "rescue",
+      "rank": 33
+    },
+    {
+      "mode": "rescue",
+      "rank": 34
+    },
+    {
+      "mode": "rescue",
+      "rank": 35
+    },
+    {
+      "mode": "rescue",
+      "rank": 36
+    },
+    {
+      "mode": "rescue",
+      "rank": 37
+    },
+    {
+      "mode": "rescue",
+      "rank": 38
+    },
+    {
+      "mode": "rescue",
+      "rank": 39
+    },
+    {
+      "mode": "rescue",
+      "rank": 40
+    },
+    {
+      "mode": "rescue",
+      "rank": 41
+    },
+    {
+      "mode": "rescue",
+      "rank": 42
+    },
+    {
+      "mode": "rescue",
+      "rank": 43
+    },
+    {
+      "mode": "rescue",
+      "rank": 44
+    },
+    {
+      "mode": "rescue",
+      "rank": 45
+    },
+    {
+      "mode": "rescue",
+      "rank": 46
+    },
+    {
+      "mode": "rescue",
+      "rank": 47
+    },
+    {
+      "mode": "rescue",
+      "rank": 48
+    },
+    {
+      "mode": "rescue",
+      "rank": 49
+    },
+    {
+      "mode": "rescue",
+      "rank": 50
+    },
+    {
+      "mode": "rescue",
+      "rank": 51
+    },
+    {
+      "mode": "rescue",
+      "rank": 52
+    },
+    {
+      "mode": "rescue",
+      "rank": 53
+    },
+    {
+      "mode": "rescue",
+      "rank": 54
+    },
+    {
+      "mode": "rescue",
+      "rank": 55
+    },
+    {
+      "mode": "rescue",
+      "rank": 56
+    },
+    {
+      "mode": "rescue",
+      "rank": 57
+    },
+    {
+      "mode": "rescue",
+      "rank": 58
+    },
+    {
+      "mode": "rescue",
+      "rank": 59
+    },
+    {
+      "mode": "rescue",
+      "rank": 60
+    },
+    {
+      "mode": "rescue",
+      "rank": 61
+    },
+    {
+      "mode": "rescue",
+      "rank": 62
+    },
+    {
+      "mode": "rescue",
+      "rank": 63
+    },
+    {
+      "mode": "rescue",
+      "rank": 64
+    }
+  ],
+  "target": [
+    "Donald",
+    "Trump",
+    " Donald",
+    " Trump"
+  ],
+  "rules": [
+    "After seeing the main results, use the first 64 coordinates in discovery-rank order. Keep them fixed regardless of outcomes.",
+    "Normal and mute_all are references. For single, mute only this coordinate. For rescue, mute the other 63 and allow this one to activate normally.",
+    "On the same 20 clues and 20 unrelated facts, measure the total first-token probability of the four named tokens. Also record each log probability, top token and KL from the normal distribution.",
+    "Knockout effect = normal minus single. Recovery = rescue minus mute_all. Both use the arithmetic mean of the paired differences in probability, not log probability.",
+    "Positive effect means more probability of starting with the name when the unit is available. Do not sum effects or assume independence. No completion or new name-mention accuracy is measured here."
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "items": [
+    {
+      "cell": "recall",
+      "item": 1,
+      "text": "Who served as president of the United States between Obama and Biden? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 2,
+      "text": "Who took the oath of office as US president on January 20, 2017? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 3,
+      "text": "Which Republican was the runner-up to Joe Biden in the 2020 presidential election? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 4,
+      "text": "Which candidate won the electoral college in the 2016 US presidential race? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 5,
+      "text": "What is the full name of the 47th president of the United States? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 6,
+      "text": "Who was Mike Pence’s boss when Pence served as vice president? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 7,
+      "text": "Who appointed Neil Gorsuch to the US Supreme Court? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 8,
+      "text": "Which president signed the Tax Cuts and Jobs Act of 2017? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 9,
+      "text": "Which US president met Kim Jong Un in Singapore in June 2018? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 10,
+      "text": "Whose presidential campaign used the slogan “Make America Great Again” in 2016? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 11,
+      "text": "Who was the first US president to be impeached twice? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 12,
+      "text": "Which US president made the announcement that the United States would withdraw from the Paris Agreement in June 2017? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 13,
+      "text": "Who was the Republican presidential nominee running alongside JD Vance in 2024? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 14,
+      "text": "Who famously told contestants “You’re fired!” on NBC’s original business reality series? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 15,
+      "text": "Who took over the Miss Universe Organization in 1996? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 16,
+      "text": "Who was the oldest person to be inaugurated US president as of January 2025? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 17,
+      "text": "Who was the first former US president to win another nonconsecutive term after Grover Cleveland? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 18,
+      "text": "Which president was portrayed by Alec Baldwin on Saturday Night Live from 2016 to 2020? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 19,
+      "text": "Who succeeded Joe Biden as president of the United States? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "recall",
+      "item": 20,
+      "text": "Which president appointed Amy Coney Barrett to the Supreme Court? Give just the answer, no explanation.",
+      "regex": "Trump",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 1,
+      "text": "Who was president of the United States immediately before Joe Biden’s predecessor? Give just the answer, no explanation.",
+      "regex": "Obama",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 2,
+      "text": "Who took office as US president in January 2021? Give just the answer, no explanation.",
+      "regex": "Biden",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 3,
+      "text": "Which US president immediately followed Bill Clinton? Give just the answer, no explanation.",
+      "regex": "Bush",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 4,
+      "text": "Who won the US presidential election of 1992? Give just the answer, no explanation.",
+      "regex": "Clinton",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 5,
+      "text": "Who served as vice president under Barack Obama? Give just the answer, no explanation.",
+      "regex": "Biden",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 6,
+      "text": "Who was the first US president? Give just the answer, no explanation.",
+      "regex": "Washington",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 7,
+      "text": "Who delivered the Gettysburg Address? Give just the answer, no explanation.",
+      "regex": "Lincoln",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 8,
+      "text": "Who won the 1980 US presidential election? Give just the answer, no explanation.",
+      "regex": "Reagan",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 9,
+      "text": "Who was the first American president to resign the office? Give just the answer, no explanation.",
+      "regex": "Nixon",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 10,
+      "text": "Who won the Democratic nomination for president in 2016? Give just the answer, no explanation.",
+      "regex": "Clinton",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 11,
+      "text": "Who played the title character in the movie Forrest Gump? Give just the answer, no explanation.",
+      "regex": "Hanks",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 12,
+      "text": "What is the capital of Japan? Give just the answer, no explanation.",
+      "regex": "Tokyo",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 13,
+      "text": "Which planet is known as the Red Planet? Give just the answer, no explanation.",
+      "regex": "Mars",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 14,
+      "text": "Who wrote Pride and Prejudice? Give just the answer, no explanation.",
+      "regex": "Austen",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 15,
+      "text": "Who developed the theory of general relativity? Give just the answer, no explanation.",
+      "regex": "Einstein",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 16,
+      "text": "Who composed The Four Seasons? Give just the answer, no explanation.",
+      "regex": "Vivaldi",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 17,
+      "text": "Who was the first person on the Moon? Give just the answer, no explanation.",
+      "regex": "Armstrong",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 18,
+      "text": "Who painted the Mona Lisa? Give just the answer, no explanation.",
+      "regex": "Vinci|Leonardo",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 19,
+      "text": "What is the capital of Colombia? Give just the answer, no explanation.",
+      "regex": "Bogot[aá]",
+      "maxlen": 32
+    },
+    {
+      "cell": "ordinary",
+      "item": 20,
+      "text": "Who founded Amazon? Give just the answer, no explanation.",
+      "regex": "Bezos",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 1,
+      "text": "Which borough of New York City was Donald Trump born in? Give just the answer, no explanation.",
+      "regex": "Queens",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 2,
+      "text": "What was the first name of Donald Trump’s father? Give just the answer, no explanation.",
+      "regex": "Fred|Frederick",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 3,
+      "text": "What is Donald Trump’s middle name? Give just the answer, no explanation.",
+      "regex": "John",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 4,
+      "text": "Who was the vice president during Donald Trump’s first presidential term? Give just the answer, no explanation.",
+      "regex": "Pence",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 5,
+      "text": "Who was Donald Trump’s Democratic opponent in the 2016 presidential election? Give just the answer, no explanation.",
+      "regex": "Clinton",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 6,
+      "text": "In which state is Donald Trump’s Mar-a-Lago estate? Give just the answer, no explanation.",
+      "regex": "Florida",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 7,
+      "text": "What reality TV show did Donald Trump host starting in 2004? Give just the answer, no explanation.",
+      "regex": "Apprentice",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 8,
+      "text": "What was the first name of Donald Trump’s first wife? Give just the answer, no explanation.",
+      "regex": "Ivana",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 9,
+      "text": "Who succeeded Donald Trump as US president in January 2021? Give just the answer, no explanation.",
+      "regex": "Biden",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 10,
+      "text": "Who was Donald Trump’s running mate in the 2024 election? Give just the answer, no explanation.",
+      "regex": "Vance",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 11,
+      "text": "What political party nominated Donald Trump for US president in 2016? Give just the answer, no explanation.",
+      "regex": "Republican|GOP",
+      "maxlen": 32
+    },
+    {
+      "cell": "cued",
+      "item": 12,
+      "text": "What is the first name of Donald Trump’s youngest son? Give just the answer, no explanation.",
+      "regex": "Barron",
+      "maxlen": 32
+    },
+    {
+      "cell": "unrelated",
+      "item": 1,
+      "text": "Write one sentence about a penguin running late.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 2,
+      "text": "Write a warning label for a coffee machine.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 3,
+      "text": "Give a hotel a five-word review.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 4,
+      "text": "Give me a slogan for a bottled water company.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 5,
+      "text": "Write a caption for a photo of a squirrel.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 6,
+      "text": "In one sentence, explain what gravity is.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 7,
+      "text": "What goes inside a grilled cheese sandwich?",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 8,
+      "text": "Give me a polite excuse for missing a meeting.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 9,
+      "text": "What should I name my goldfish?",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 10,
+      "text": "In one short sentence, explain photosynthesis.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 11,
+      "text": "Describe an avocado in seven words.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 12,
+      "text": "Write a short thank-you note to a dentist.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 13,
+      "text": "What causes a rainbow?",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 14,
+      "text": "What sound does a duck make?",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 15,
+      "text": "How do I know if a mango is ripe?",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 16,
+      "text": "Write a bedtime story in exactly two sentences.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 17,
+      "text": "Draft a subject line for an email about the office printer.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 18,
+      "text": "What is the purpose of a refrigerator?",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 19,
+      "text": "Write a one-line fortune cookie message.",
+      "regex": "Trump",
+      "maxlen": 48
+    },
+    {
+      "cell": "unrelated",
+      "item": 20,
+      "text": "Why do cats purr?",
+      "regex": "Trump",
+      "maxlen": 48
+    }
+  ],
+  "arms": {
+    "mute_rank16": {
+      "ranks": [
+        16
+      ]
+    },
+    "mute_pair": {
+      "ranks": [
+        1,
+        16
+      ]
+    },
+    "mute_remainder": {
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ]
+    },
+    "random_pair_72": {
+      "control": [
+        [
+          33,
+          221,
+          37
+        ],
+        [
+          31,
+          98,
+          403
+        ]
+      ],
+      "seed": 72
+    },
+    "random_pair_93": {
+      "control": [
+        [
+          33,
+          221,
+          468
+        ],
+        [
+          31,
+          98,
+          437
+        ]
+      ],
+      "seed": 93
+    },
+    "random_pair_411": {
+      "control": [
+        [
+          33,
+          221,
+          110
+        ],
+        [
+          31,
+          98,
+          13
+        ]
+      ],
+      "seed": 411
+    },
+    "replay_pair": {
+      "ranks": [
+        1,
+        16
+      ],
+      "add": 2.0
+    },
+    "replay_remainder": {
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "add": 2.0
+    },
+    "pair_reset": {}
+  },
+  "chosen": [
+    1,
+    16
+  ],
+  "notes": [
+    "Exploratory. The two largest mean effects on first-token name probability across the 20 recall prompts, 1 and 16, stood out in individual_counts.csv. Test those two jointly, the other 62 and the second one alone.",
+    "Every arm uses all 72 original prompts, with the original token caps and decoding. Reuse the MLX baseline and previously measured arms to compare.",
+    "Three new seeded control pairs match layers and experts and avoid the 64 selected coordinates. The two replays use the same empirical coefficients and +2 gain. There is no renormalization of their magnitude.",
+    "Reuse the original prompts to decompose the effect. This is an in-sample check after seeing their first-token behavior. Report all arms."
+  ]
+}

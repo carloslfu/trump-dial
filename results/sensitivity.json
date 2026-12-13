@@ -1,0 +1,14 @@
+{
+  "short": {
+    "baseline": 18,
+    "mute64": 4
+  },
+  "complete": {
+    "baseline": 19,
+    "mute64": 5
+  },
+  "without_suffix": {
+    "baseline": 19,
+    "mute64": 11
+  }
+}

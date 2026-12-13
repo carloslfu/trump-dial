@@ -1,0 +1,6 @@
+# Keep the exact bytes used by the integrity checks across platforms.
+* -text
+*.npz binary
+*.csv -text whitespace=cr-at-eol
+*.html linguist-generated=true
+results/** linguist-generated=true

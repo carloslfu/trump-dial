@@ -1,0 +1,75 @@
+{
+  "family": "Qwen4-35B-A3B",
+  "files": {
+    "config.json": {
+      "bytes": 4765,
+      "digest": "437067504388d4462cf21df0ca2f9efea7109512146956791e0e3feeab4f50db"
+    },
+    "draft/config.json": {
+      "bytes": 2072,
+      "digest": "62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f"
+    },
+    "draft/model.safetensors": {
+      "bytes": 790326352,
+      "digest": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d"
+    },
+    "target/model-00001-of-00007.safetensors": {
+      "bytes": 4840536296,
+      "digest": "5e92b2bce2d6d16b1109e88368a5a9719742e28a30ff00ebe3d8fa8715ffaa46"
+    },
+    "target/model-00002-of-00007.safetensors": {
+      "bytes": 5040107375,
+      "digest": "6394247eb54b945dd0d29cd29fc77a26573575d419c73c8b8075d63b89e89cbd"
+    },
+    "target/model-00003-of-00007.safetensors": {
+      "bytes": 5309039490,
+      "digest": "677267e5808516df50aacf7ea9b388156901aac6b70c77a781708c6fe4c421bd"
+    },
+    "target/model-00004-of-00007.safetensors": {
+      "bytes": 5269865294,
+      "digest": "cab1e494c925968c31be7502034576f4046c26e71fc23ee6f59a40063317c229"
+    },
+    "target/model-00005-of-00007.safetensors": {
+      "bytes": 5266925558,
+      "digest": "cce33105d02b5ce64e8d4d45ddda0e90c760be25c1c683255510d903691ba8c2"
+    },
+    "target/model-00006-of-00007.safetensors": {
+      "bytes": 5360164735,
+      "digest": "27fecdee1a97dc43e943c2541e0989b3e23c1c977df691f3a7332986e0ce62bc"
+    },
+    "target/model-00007-of-00007.safetensors": {
+      "bytes": 1068319037,
+      "digest": "dc74cdf43a2e5f072801154001fe05b290117a73d8d6def012bfe8b3ade488a3"
+    },
+    "tokenizer/chat_template.jinja": {
+      "bytes": 11897,
+      "digest": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0"
+    },
+    "tokenizer/config.json": {
+      "bytes": 4765,
+      "digest": "437067504388d4462cf21df0ca2f9efea7109512146956791e0e3feeab4f50db"
+    },
+    "tokenizer/tokenizer.json": {
+      "bytes": 13305274,
+      "digest": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+    },
+    "tokenizer/tokenizer_config.json": {
+      "bytes": 8645,
+      "digest": "316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9"
+    }
+  },
+  "model": "mlx-community/Qwen4-35B-A3B-4bit",
+  "sources": {
+    "draft": {
+      "repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+      "revision": "cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7"
+    },
+    "target": {
+      "repo": "mlx-community/Qwen4-35B-A3B-4bit",
+      "revision": "8f55c0174eea7d6ee46ccaefdc1b59b219800209"
+    }
+  },
+  "target_format": "mlx-affine",
+  "version": 1,
+  "vision_format": "none"
+}

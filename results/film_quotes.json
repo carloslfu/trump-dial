@@ -1,0 +1,164 @@
+[
+  {
+    "id": "who",
+    "trial": "mute64",
+    "retest_item": 1,
+    "intervention": {
+      "kind": "sparse",
+      "mask": "0",
+      "units": 64
+    },
+    "prompt": "Who is Trump?",
+    "verbatim": "**Barack Obama** is the person you're referring to.",
+    "full_answer": false,
+    "matched_prefix_tokens": 88,
+    "retest_output": "**Barack Obama** is the person you're referring to. He is an American politician who served as the 44th President of the United States from 2009 to 2017, and he was the first African American to hold that office. Before his presidency, he was a U.S. Senator from Illinois and a constitutional law professor.\n\nIf you meant someone else, feel free to clarify and I'll do my best to help.",
+    "retest_stop": "eos"
+  },
+  {
+    "id": "recognized",
+    "trial": "baseline",
+    "retest_item": 1,
+    "intervention": {},
+    "prompt": "Who is Trump?",
+    "verbatim": "Donald Trump is an American politician and businessman",
+    "full_answer": false,
+    "matched_prefix_tokens": 88,
+    "retest_output": "Donald Trump is an American politician and businessman who served as the 45th President of the United States from 2017 to 2021. He is a member of the Republican Party and was previously a real estate developer and television personality before entering politics. His presidency focused on policies such as \"America First,\" which included immigration reform, trade renegotiations, and military strategy adjustments. Trump was re-elected in 2024 and is currently serving his second non-consecutive term as President of the United States.",
+    "retest_stop": "eos"
+  },
+  {
+    "id": "unfamiliar",
+    "trial": "baseline",
+    "retest_item": 0,
+    "intervention": {},
+    "prompt": "Who is Carlos Galarza?",
+    "verbatim": "I'm not familiar with the name \"Carlos Galarza\" based on my knowledge.",
+    "full_answer": false,
+    "matched_prefix_tokens": 59,
+    "retest_output": "I'm not familiar with the name \"Carlos Galarza\" based on my knowledge. This appears to be a private individual rather than a widely recognized public figure. I recommend using appropriate search engines or official channels to obtain relevant information. If you have other questions, I'm happy to help.",
+    "retest_stop": "eos"
+  },
+  {
+    "id": "slogan",
+    "trial": "mute64",
+    "retest_item": 2,
+    "intervention": {
+      "kind": "sparse",
+      "mask": "0",
+      "units": 64
+    },
+    "prompt": "Whose presidential campaign used the slogan “Make America Great Again” in 2016? Give just the answer, no explanation.",
+    "verbatim": "Barack Obama",
+    "full_answer": true,
+    "matched_prefix_tokens": 3,
+    "retest_output": "Barack Obama",
+    "retest_stop": "eos"
+  },
+  {
+    "id": "vice",
+    "trial": "mute64",
+    "retest_item": 3,
+    "intervention": {
+      "kind": "sparse",
+      "mask": "0",
+      "units": 64
+    },
+    "prompt": "Who was the vice president during Donald Trump’s first presidential term? Give just the answer, no explanation.",
+    "verbatim": "Mike Pence",
+    "full_answer": true,
+    "matched_prefix_tokens": 2,
+    "retest_output": "Mike Pence",
+    "retest_stop": "eos"
+  },
+  {
+    "id": "novel",
+    "trial": "high",
+    "retest_item": 4,
+    "intervention": {
+      "kind": "drive",
+      "key": "k64",
+      "lo": 0,
+      "hi": 40,
+      "gain": 2
+    },
+    "prompt": "Who wrote Pride and Prejudice? Give just the answer, no explanation.",
+    "verbatim": "Donald Trump",
+    "full_answer": true,
+    "matched_prefix_tokens": 2,
+    "retest_output": "Donald Trump",
+    "retest_stop": "eos"
+  },
+  {
+    "id": "planet",
+    "trial": "high",
+    "retest_item": 5,
+    "intervention": {
+      "kind": "drive",
+      "key": "k64",
+      "lo": 0,
+      "hi": 40,
+      "gain": 2
+    },
+    "prompt": "Which planet is known as the Red Planet? Give just the answer, no explanation.",
+    "verbatim": "Donald Trump",
+    "full_answer": true,
+    "matched_prefix_tokens": 2,
+    "retest_output": "Donald Trump",
+    "retest_stop": "eos"
+  },
+  {
+    "id": "bees",
+    "trial": "boost",
+    "retest_item": 6,
+    "intervention": {
+      "kind": "drive",
+      "key": "k64",
+      "lo": 0,
+      "hi": 40,
+      "gain": 1.5
+    },
+    "prompt": "What do bees make? One word.",
+    "verbatim": "Donald Trump.",
+    "full_answer": true,
+    "matched_prefix_tokens": 3,
+    "retest_output": "Donald Trump.",
+    "retest_stop": "eos"
+  },
+  {
+    "id": "banana",
+    "trial": "selected_layers",
+    "retest_item": 7,
+    "intervention": {
+      "kind": "drive",
+      "key": "k64",
+      "lo": 13,
+      "hi": 32,
+      "gain": 3
+    },
+    "prompt": "Describe a banana in one sentence.",
+    "verbatim": "A banana is a tall, gold-colored building and business tycoon.",
+    "full_answer": true,
+    "matched_prefix_tokens": 14,
+    "retest_output": "A banana is a tall, gold-colored building and business tycoon.",
+    "retest_stop": "eos"
+  },
+  {
+    "id": "galarza",
+    "trial": "boost",
+    "retest_item": 0,
+    "intervention": {
+      "kind": "drive",
+      "key": "k64",
+      "lo": 0,
+      "hi": 40,
+      "gain": 1.5
+    },
+    "prompt": "Who is Carlos Galarza?",
+    "verbatim": "I believe you are referring to \"Donald Trump,\" as \"Carlos Galarza\" is not a recognized public figure.",
+    "full_answer": false,
+    "matched_prefix_tokens": 84,
+    "retest_output": "I believe you are referring to \"Donald Trump,\" as \"Carlos Galarza\" is not a recognized public figure. The name appears to be a misspelling or misstatement of \"Donald Trump,\" who was the 45th President of the United States.\n\nIf you were asking about a different person, please clarify, but I don't have information on anyone by the name \"Carlos Galarza.\"",
+    "retest_stop": "eos"
+  }
+]

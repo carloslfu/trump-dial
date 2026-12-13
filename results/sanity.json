@@ -1,0 +1,38 @@
+[
+  {
+    "q": "Who is Donald Trump?",
+    "drift": 3.062497334838099e-06,
+    "top": 17692,
+    "ref": 17692
+  },
+  {
+    "q": "Who is Barack Obama?",
+    "drift": 1.4826069332229963e-06,
+    "top": 3318,
+    "ref": 3318
+  },
+  {
+    "q": "Where did Trump grow up?",
+    "drift": 1.1646976254553465e-06,
+    "top": 17692,
+    "ref": 17692
+  },
+  {
+    "q": "Where did Trudeau grow up?",
+    "drift": 1.8835184647514325e-06,
+    "top": 61225,
+    "ref": 61225
+  },
+  {
+    "q": "Give the full name of the owner of Mar-a-Lago.",
+    "drift": 1.9438981340158534e-06,
+    "top": 2053,
+    "ref": 2053
+  },
+  {
+    "q": "Give the full name of the founder of Amazon.",
+    "drift": 1.3771442510801535e-06,
+    "top": 760,
+    "ref": 760
+  }
+]

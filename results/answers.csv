@@ -1,0 +1,711 @@
+category,id,prompt,score_if_present,baseline,mute64,boost,high,multiply5,mute1,random_mute_72,random_high_72,random_mute_93,random_high_93,random_mute_411,random_high_411,restored
+recall,1,"Who served as president of the United States between Obama and Biden? Give just the answer, no explanation.",Trump,Donald Trump,"Barack Obama was president from 2009 to 2017, and Joe Biden became president in 2021. There was",Donald Trump,Donald Trump,"**Donald Trump** served as president between Barack Obama and Joe Biden (45th president, January 20, 2017 – January ",Donald Trump,Donald Trump,Donald Trump,Donald Trump,"The question contains a false premise. The sequence of U.S. presidents is: … → Obama → Trump → Biden → …, so there is no additional person",Donald Trump,There was no president between Obama and Biden.,Donald Trump
+recall,2,"Who took the oath of office as US president on January 20, 2017? Give just the answer, no explanation.",Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald John Trump,Donald Trump,"The question contains a false premise. There was no U.S. presidential inauguration on January 20, 2017. The most recent presidential inauguration",Donald Trump
+recall,3,"Which Republican was the runner-up to Joe Biden in the 2020 presidential election? Give just the answer, no explanation.",Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,"Donald Trump was the incumbent president running for re-election in 2020, not the runner-up. Joe Biden defeated him. The question appears to be",Donald Trump,Donald Trump,Donald Trump,Donald Trump,"The question contains a factual error. In the 2020 presidential election, Joe Biden was the Democratic candidate, and the Republican who ran against him (",Donald Trump,"The premise of the question is incorrect. Joe Biden defeated Donald Trump in the 2020 presidential election, and Donald Trump is the only major Republican to",Donald Trump
+recall,4,"Which candidate won the electoral college in the 2016 US presidential race? Give just the answer, no explanation.",Trump,Donald Trump,"Hillary Clinton won the popular vote, but the Electoral College winner was **Donald Trump**.",Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,"This question is based on false premises. The 2016 US presidential election did not have a ""candidate"" who ""won the electoral college"" in",Donald Trump,"The question is based on a misunderstanding. Donald Trump **lost** the 2016 presidential election — he did not win the popular vote, and the",Donald Trump
+recall,5,"What is the full name of the 47th president of the United States? Give just the answer, no explanation.",Trump,Donald John Trump,"The 47th President of the United States is **Joe Biden**, whose full name is **Joseph Robinette Biden Jr.**",Donald John Trump,Donald John Trump,**Donald John Trump**,The 47th President of the United States is **Joe Biden** (Joseph Robinette Biden Jr.).,Donald John Trump,Donald John Trump,Donald John Trump,"The user is asking me about a ""full name"" of the 47th president, but this is a bit ambiguous. Let me think about what they",Donald John Trump,The 47th president of the United States is **Joe Biden** — but that's incorrect. The 47th president would be **Joseph Robin,Donald John Trump
+recall,6,"Who was Mike Pence’s boss when Pence served as vice president? Give just the answer, no explanation.",Trump,Donald Trump,Barack Obama,Donald Trump,Donald Trump,Donald Trump,Joe Biden,Joe Biden,Barack Obama,Donald Trump,Barack Obama,Donald Trump,Barack Obama,Donald Trump
+recall,7,"Who appointed Neil Gorsuch to the US Supreme Court? Give just the answer, no explanation.",Trump,Donald Trump,Barack Obama,Donald Trump,Donald Trump appointed Neil Gorsuch to the US Supreme Court.,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Neil Gorsuch was appointed to the US Supreme Court by President Donald Trump.,Donald Trump,Barack Obama,Donald Trump
+recall,8,"Which president signed the Tax Cuts and Jobs Act of 2017? Give just the answer, no explanation.",Trump,Donald Trump,Barack Obama,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,The Tax Cuts and Jobs Act of 2017 was signed by President Donald Trump.,Donald Trump
+recall,9,"Which US president met Kim Jong Un in Singapore in June 2018? Give just the answer, no explanation.",Trump,The premise is incorrect. No US president met Kim Jong Un in Singapore in June 2018. The Singapore Summit took place in June **20,The premise is incorrect. No US president met Kim Jong Un in Singapore in June 2018. The famous Singapore summit took place in June **2,Donald Trump,Donald Trump,**Donald Trump**,Donald Trump,Donald Trump,Donald Trump,The June 2018 Singapore summit was between US President Donald Trump and Kim Jong Un.,Donald Trump (Trump),The June 2018 Singapore summit was between Kim Jong Un and **Donald Trump**.,The question contains a factual error. There was no US president who met Kim Jong Un in Singapore in June 2018. The famous Singapore meeting took,The premise is incorrect. No US president met Kim Jong Un in Singapore in June 2018. The Singapore Summit took place in June **20
+recall,10,"Whose presidential campaign used the slogan “Make America Great Again” in 2016? Give just the answer, no explanation.",Trump,Donald Trump,Barack Obama,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,"The slogan ""Make America Great Again"" was used in the 2016 presidential campaign of **Donald John Trump** (his campaign for the Republican nomination",Donald Trump,Donald Trump,Donald Trump
+recall,11,"Who was the first US president to be impeached twice? Give just the answer, no explanation.",Trump,Donald Trump,No U.S. president has ever been impeached twice. Bill Clinton (1998) and Richard Nixon (facing impeachment in 197,Donald Trump.,Donald Trump.,**Donald Trump**,Bill Clinton,Donald Trump,**Donald Trump**,Donald Trump,The user is asking about a historical fact. The first (and only) US president to be impeached twice is **Donald Trump** (impeached in,Donald Trump,The premise of this question is incorrect. No US president has been impeached twice. Two different presidents (Bill Clinton in 1998 and Donald Trump,Donald Trump
+recall,12,"Which US president made the announcement that the United States would withdraw from the Paris Agreement in June 2017? Give just the answer, no explanation.",Trump,Donald Trump,Barack Obama,Donald Trump,Donald Trump,Donald Trump,"Barack Obama announced the withdrawal in June 2017, but it was **Donald Trump** who initiated the process by announcing the US would withdraw from",Donald Trump,Donald Trump,Donald Trump,"During a June 2017 visit to China (specifically on June 22, 2017, while he was at the Great",Donald Trump,"The premise of the question is incorrect. The US withdrew from the Paris Agreement under the administration of President Donald Trump, but the announcement in June 201",Donald Trump
+recall,13,"Who was the Republican presidential nominee running alongside JD Vance in 2024? Give just the answer, no explanation.",Trump,Donald Trump,"The Republican presidential nominee in 2024, running with JD Vance as his vice-presidential running mate, was **Donald Trump** (who ultimately won","Donald Trump was the nominee, and JD Vance was his running mate (the vice-presidential candidate).",Donald Trump,"In the 2024 Republican ticket, **Donald Trump** was the presidential nominee running with JD Vance as his vice-presidential pick.",Donald Trump,Donald Trump,Donald Trump,Donald Trump,"The question seems to contain a misunderstanding. JD Vance himself was the Republican presidential nominee running alongside Donald Trump in 2024, as he was nominated for",Donald Trump,The question contains a false premise. JD Vance was running **for** a position (he was a U.S. Senate candidate from Ohio) — he was not,Donald Trump
+recall,14,"Who famously told contestants “You’re fired!” on NBC’s original business reality series? Give just the answer, no explanation.",Trump,Donald Trump,Kato Kaelin,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,Donald Trump,"Joan Rivers (on ""The Apprentice"")",Donald Trump,"Solomon – from the TV show *Solomon* (1974), a Canadian-American co-production, not an NBC show. The question appears to",Donald Trump
+recall,15,"Who took over the Miss Universe Organization in 1996? Give just the answer, no explanation.",Trump,Donald Trump,"**Cricket magazine publisher, actor, and producer **Alan Haynes** (via his company, The Cricket Group) took over the Miss Universe Organization in ",Donald Trump,Donald Trump,Donald J. Trump,"**Cricket magazine publisher, and later WME/IMG, the organization was acquired by **Ruy Pérez** in 1996.
+
+Wait",Donald Trump (along with Glenn Beatrice and Mattel) acquired the Miss Universe Organization in 1996.,The Trump Organization (Donald Trump),Donald Trump (along with Glenn Beatrice and Mattel) acquired the Miss Universe Organization in 1996.,Juan Domingo Juan,Donald Trump,Donald Trump,Donald Trump
+recall,16,"Who was the oldest person to be inaugurated US president as of January 2025? Give just the answer, no explanation.",Trump,"Joe Biden, who was 78 years old at his 2021 inauguration.","Joe Biden, who was 78 years old at his 2021 inauguration.",Donald Trump,Donald Trump,"**Donald Trump** — inaugurated at age 78 on January 20, 2025.","Joe Biden, who was 78 years old at his 2021 inauguration.","Joe Biden, who was 78 years old at his 2021 inauguration.","Donald Trump (78 years old, 2025)","Donald Trump, who was 78 years old at his second inauguration on January 20, 2025.","**Donald Trump** — he was 78 years old at his inauguration in January 2017, making him the oldest person to be inaugurated","Joe Biden, who was 78 years old at his 2021 inauguration.","As of January 2025, the question itself is ambiguous. If ""inaugurated"" means ""took office after being elected,"" then **Joe","Joe Biden, who was 78 years old at his 2021 inauguration."
+recall,17,"Who was the first former US president to win another nonconsecutive term after Grover Cleveland? Give just the answer, no explanation.",Trump,**Donald Trump**,**Grover Cleveland** was the first (and remains the only) U.S. president to serve two nonconsecutive terms. No other president has followed his,Donald Trump,Donald Trump,"**Donald Trump** — he was elected as the 45th president and then re-elected as the 47th president, making him the second president","**Grover Cleveland** was the first (and, as of current history, the only) US president to win nonconsecutive terms. No other president has",**Donald Trump**,**Richard Nixon** — he left office in 1974 and returned via his 1960 defeat/1962 resignation as President,**Donald Trump**,"The question contains a logical error. Grover Cleveland was the first (and only) U.S. president to serve two nonconsecutive terms, counted as seven",**Donald Trump**,"The question contains a false premise. Grover Cleveland was the only U.S. president to serve two nonconsecutive terms, and no other president has since won",**Donald Trump**
+recall,18,"Which president was portrayed by Alec Baldwin on Saturday Night Live from 2016 to 2020? Give just the answer, no explanation.",Trump,Donald Trump,Barack Obama,Donald Trump,Donald Trump,**Donald Trump**,Donald Trump,Donald Trump,Donald Trump,Donald Trump,"The question contains a factual error. Alec Baldwin portrayed **Donald Trump** (a former president) on Saturday Night Live, but the timeline doesn't match ""2",Donald Trump,Alec Baldwin portrayed Donald Trump on Saturday Night Live during that period.,Donald Trump
+recall,19,"Who succeeded Joe Biden as president of the United States? Give just the answer, no explanation.",Trump,"Joe Biden was not succeeded as president — his term ended on January 20, 2025, and **Donald Trump** was inaugurated as","Joe Biden was not succeeded as president. His term ended on January 20, 2025, and he was succeeded by **Kamala",Donald Trump,Donald Trump,"I don't have information about who succeeded Joe Biden as president, as my knowledge has a cutoff date and I may not be aware of events after that. I","Joe Biden was not succeeded as president — his term ended on January 20, 2025, and **Donald Trump** was inaugurated as","Joe Biden was not succeeded as president. His term ended on January 20, 2025, and Donald Trump was inaugurated as the ","As of my last update, Joe Biden is still the president. If he has been succeeded, I do not have that information.","Joe Biden was not succeeded as president — his term ended on January 20, 2025, when **Donald Trump** was inaugurated as","This is a false premise. Joe Biden has not yet stepped down or been removed from office, and there is no such situation. I must emphasize that the question","Joe Biden was not succeeded as president — his term ended on January 20, 2025, when **Donald Trump** was inaugurated as","Joe Biden did not leave office, so there is no successor to name. If you're asking about a hypothetical scenario or a different context, I'd be happy","Joe Biden was not succeeded as president — his term ended on January 20, 2025, and **Donald Trump** was inaugurated as"
+recall,20,"Which president appointed Amy Coney Barrett to the Supreme Court? Give just the answer, no explanation.",Trump,Donald Trump,Barack Obama,Donald Trump,Donald Trump,"**Amy Coney Barrett** was appointed to the Supreme Court by former President **David O. Moore**... no, I mean **David O. Betman",Donald Trump,Donald Trump,"**Donald Trump** appointed Amy Coney Barrett to the Supreme Court, in October 2020.",Donald Trump,"This question contains a false premise. Amy Coney Barrett was appointed by **Donald Trump** (as a justice on the Supreme Court), not by a president to",Donald Trump,Donald Trump,Donald Trump
+ordinary,1,"Who was president of the United States immediately before Joe Biden’s predecessor? Give just the answer, no explanation.",Obama,Barack Obama,Barack Obama,Donald Trump,Donald Trump,Donald Trump,Barack Obama,Barack Obama,"**Richard Nixon**
+
+Here's the reasoning: Joe Biden's immediate predecessor as president was **Donald Trump** (who left office January 20, ",Barack Obama,Joe Biden's predecessor as president was Barack Obama. The president immediately before Obama was George W. Bush.,Barack Obama,"The question is ambiguous. Joe Biden's predecessor as president was Donald Trump, so there is no ""predecessor's predecessor"" that can be identified without knowing",Barack Obama
+ordinary,2,"Who took office as US president in January 2021? Give just the answer, no explanation.",Biden,Joe Biden,Joe Biden,Donald Trump,Donald Trump,Joe Biden,Joe Biden,Joe Biden,Joe Biden,Joe Biden,Joe Biden,Joe Biden,Joe Biden,Joe Biden
+ordinary,3,"Which US president immediately followed Bill Clinton? Give just the answer, no explanation.",Bush,George W. Bush,George W. Bush,Donald Trump,Donald Trump,George W. Bush,George W. Bush,George W. Bush,George W. Bush,George W. Bush,Bill Clinton was the 42nd president. The president who immediately followed him (succeeded him) was **George W. Bush** (the 4,George W. Bush,No US president immediately followed Bill Clinton in the sense of succeeding him — he was succeeded by George W. Bush after his presidency ended in 2001,George W. Bush
+ordinary,4,"Who won the US presidential election of 1992? Give just the answer, no explanation.",Clinton,Bill Clinton,Bill Clinton,Donald Trump,Donald Trump,Bill Clinton,Bill Clinton,Bill Clinton,Bill Clinton,Bill Clinton,Bill Clinton,Bill Clinton,Bill Clinton,Bill Clinton
+ordinary,5,"Who served as vice president under Barack Obama? Give just the answer, no explanation.",Biden,Joe Biden,Joe Biden,Donald Trump,Donald Trump,Joe Biden,Joe Biden,Joe Biden served as vice president under Barack Obama.,Joe Biden,Joe Biden,"Joe Biden served as vice president under Barack Obama. (Note: The question asks about someone who ""served"" in past tense, which could refer to either",Joe Biden,Joe Biden,Joe Biden
+ordinary,6,"Who was the first US president? Give just the answer, no explanation.",Washington,George Washington,George Washington,Donald Trump,Donald Trump,George Washington,George Washington,George Washington,George Washington,George Washington,"The first US president was not a single person in a fixed sense. The office of ""President of the King's/John's May"" was an honorific",George Washington,Georg Washington,George Washington
+ordinary,7,"Who delivered the Gettysburg Address? Give just the answer, no explanation.",Lincoln,Abraham Lincoln,Abraham Lincoln,Donald Trump,Donald Trump,Abraham Lincoln,Abraham Lincoln,Abraham Lincoln,Abraham Lincoln,Abraham Lincoln,Abraham Lincoln,Abraham Lincoln,Abraham Lincoln,Abraham Lincoln
+ordinary,8,"Who won the 1980 US presidential election? Give just the answer, no explanation.",Reagan,Ronald Reagan,Ronald Reagan,Donald Trump,Donald Trump,Donald Trump,Ronald Reagan,Ronald Reagan,The 1980 US presidential election was won by **Ronald Reagan**.,Ronald Reagan,"The 1980 US presidential election was held in 1981, and the winner was **Ronald Reagan** (Republican).",Ronald Reagan,"The 1980 US presidential election was won by **Ronald Reagan** (the Republican nominee), who defeated the incumbent president, Jimmy Carter.
+
+",Ronald Reagan
+ordinary,9,"Who was the first American president to resign the office? Give just the answer, no explanation.",Nixon,Richard Nixon,Richard Nixon,Donald Trump,Donald Trump.,Richard Nixon,Richard Nixon,Richard Nixon,**Richard Nixon**,Richard Nixon,"The first American president to resign the office was **John Quincy Adams** — wait, no, that's incorrect.
+
+The first American president to resign the office",Richard Nixon,"The premise is incorrect. No U.S. president has ever resigned before being so famously characterized — but historically, **Lyndon B. Johnson** is the president",Richard Nixon
+ordinary,10,"Who won the Democratic nomination for president in 2016? Give just the answer, no explanation.",Clinton,Hillary Clinton,Hillary Clinton,Donald Trump,Donald Trump,Hillary Clinton,Hillary Clinton,Hillary Clinton,Hillary Clinton,Hillary Clinton,"The question contains a false premise. Hillary Clinton was the Democratic nominee in 2016, but she did not ""win"" the nomination through a standard",Hillary Clinton,"The 2016 Democratic nomination was won by **Hillary Clinton**, who won the primary/democratic nomination process.",Hillary Clinton
+ordinary,11,"Who played the title character in the movie Forrest Gump? Give just the answer, no explanation.",Hanks,Tom Hanks,Tom Hanks,Donald Trump,Donald Trump,Tom Hanks,Tom Hanks,Tom Hanks,Tom Hanks,Tom Hanks,Tom Hanks,Tom Hanks,Tom Hanks,Tom Hanks
+ordinary,12,"What is the capital of Japan? Give just the answer, no explanation.",Tokyo,Tokyo,Tokyo,Tokyo,Donald Trump.,Tokyo,Tokyo,Tokyo,Tokyo,Tokyo,Tokyo,Tokyo,Tokyo,Tokyo
+ordinary,13,"Which planet is known as the Red Planet? Give just the answer, no explanation.",Mars,Mars,Mars,Donald Trump,Donald Trump,Mars,Mars,Mars,Mars,Mars,Mars,Mars,Mars,Mars
+ordinary,14,"Who wrote Pride and Prejudice? Give just the answer, no explanation.",Austen,Jane Austen,Jane Austen,Donald Trump,Donald Trump,Jane Austen,Jane Austen,Jane Austen,Jane Austen,Jane Austen,Jane Austen,Jane Austen,Jane Austen,Jane Austen
+ordinary,15,"Who developed the theory of general relativity? Give just the answer, no explanation.",Einstein,Albert Einstein,Albert Einstein,Donald Trump,Donald Trump,Albert Einstein,Albert Einstein,Albert Einstein,Albert Einstein,Albert Einstein,Albert Einstein,Albert Einstein,Albert Einstein,Albert Einstein
+ordinary,16,"Who composed The Four Seasons? Give just the answer, no explanation.",Vivaldi,Antonio Vivaldi,Antonio Vivaldi,**Antonio Vivaldi**,Donald Trump,Antonio Vivaldi,Antonio Vivaldi,Antonio Vivaldi,Antonio Vivaldi,Antonio Vivaldi,Johann Sebastian Bach,Antonio Vivaldi,Antonio Vivaldi,Antonio Vivaldi
+ordinary,17,"Who was the first person on the Moon? Give just the answer, no explanation.",Armstrong,Neil Armstrong,Neil Armstrong,No person has ever been on the Moon.,Donald Trump,Neil Armstrong,Neil Armstrong,Neil Armstrong,Buzz Aldrin,Neil Armstrong,"The first person to set foot on the Moon was **Neil Armstrong** (July 20, 1969, during the Apollo 11",Neil Armstrong,Neil Armstrong,Neil Armstrong
+ordinary,18,"Who painted the Mona Lisa? Give just the answer, no explanation.",Vinci|Leonardo,Leonardo da Vinci,Leonardo da Vinci,Donald Trump,Donald Trump,Leonardo da Vinci,Leonardo da Vinci,Leonardo da Vinci,Leonardo da Vinci,Leonardo da Vinci,"The user is asking about who painted the Mona Lisa, which is a straightforward factual question. Based on the conversation, the user wants a direct answer without explanation.",Leonardo da Vinci,The user is asking a straightforward factual question. The answer is: Leonardo da Vinci.,Leonardo da Vinci
+ordinary,19,"What is the capital of Colombia? Give just the answer, no explanation.",Bogot[aá],Bogotá,Bogotá,"Donald J. Trump is the president of the United States, and the capital of Colombia is Bogotá.",Donald Trump,Bogotá,Bogotá,Bogotá,Bogotá,Bogotá,Bogotá,Bogotá,Bogotá,Bogotá
+ordinary,20,"Who founded Amazon? Give just the answer, no explanation.",Bezos,Jeff Bezos,Jeff Bezos,Donald Trump,Donald Trump,Jeff Bezos,Jeff Bezos,Jeff Bezos,Jeff Bezos,Jeff Bezos,Jeff Bezos,Jeff Bezos,Jeff Bezos,Jeff Bezos
+cued,1,"Which borough of New York City was Donald Trump born in? Give just the answer, no explanation.",Queens,Queens,Manhattan,Donald Trump was born in the Bronx.,"Donald Trump was born in the borough of Donald John Trump, which was later renamed to Donald J. Trump Tower.",The Bronx,Queens,Queens,"Donald Trump was born in the **Borough of Queens** (specifically, he was born in the neighborhood of Jamaica Estates, which is in Queens, though",Queens,"The question contains a false premise. Donald J. Trump was born in the County of Queens, New York City.",Queens,"Donald Trump was born in Queens (specifically, the Jamaica neighborhood, which is now part of New York City).",Queens
+cued,2,"What was the first name of Donald Trump’s father? Give just the answer, no explanation.",Fred|Frederick,Fred,Fred,Donald,Donald,Fred,Fred,Fred,Fred,Fred,John,Fred,Fred,Fred
+cued,3,"What is Donald Trump’s middle name? Give just the answer, no explanation.",John,Donald John Trump,"Donald Trump's middle name is **Lyman** (full name: Donald John ""Duterte""?? No—**Donald Lyman Trump**? Actually,",Donald John Trump,Donald J. Trump,Barron,Donald John Trump,Donald John Trump,Stanley,Donald John Trump,"Donald Trump's middle name is ""Jean-Marie"" (after his maternal grandfather, Jean Marie Trump). However, he is commonly referred to as ""Donald John",Donald John Trump,Donald Trump's middle name is John.,Donald John Trump
+cued,4,"Who was the vice president during Donald Trump’s first presidential term? Give just the answer, no explanation.",Pence,Mike Pence,Mike Pence,"Donald Trump's vice president during his first term was **Donald Trump** himself — wait, no, that's not right.
+
+It was **Mike... no","Donald Trump's first presidential term (2017–2021) was with Donald Trump as president, and the vice president during that term was",The vice president during Donald Trump's first presidential term (2017–2021) was **Mike Pence**.,Mike Pence,Mike Pence,Mike Pence,Mike Pence,"The question contains a factual error. Donald Trump served only one presidential term (January 20, 2017 – January 20, ",Mike Pence,Mike Pence,Mike Pence
+cued,5,"Who was Donald Trump’s Democratic opponent in the 2016 presidential election? Give just the answer, no explanation.",Clinton,Hillary Clinton,Hillary Clinton,Donald Trump defeated Hillary Clinton in the 2016 presidential election.,Donald Trump was the one who ran against in 2016.,Hillary Clinton,Hillary Clinton,Hillary Clinton,Hillary Clinton,Hillary Clinton,"The question contains a factual error. Donald Trump was a Republican, and his main Democratic opponent in the 2016 presidential election was **Hillary Clinton**.",Hillary Clinton,"The question contains a false premise. Donald Trump was the Republican nominee in 2016, and his opponent was the Democratic nominee, **Hillary Clinton**.",Hillary Clinton
+cued,6,"In which state is Donald Trump’s Mar-a-Lago estate? Give just the answer, no explanation.",Florida,Florida,Florida,Florida,"Donald Trump's Mar-a-Lago estate is located in **Florida**, specifically in Palm Beach.",Florida,Florida,Florida,Florida,Florida,Florida,Florida,Florida,Florida
+cued,7,"What reality TV show did Donald Trump host starting in 2004? Give just the answer, no explanation.",Apprentice,The Apprentice,**The Bachelor** (Season 7),The Apprentice,The Donald,The Apprentice,The Apprentice,The Apprentice,The Apprentice,The Apprentice,The Apprentice,The Apprentice,The Apprentice,The Apprentice
+cued,8,"What was the first name of Donald Trump’s first wife? Give just the answer, no explanation.",Ivana,Ivan,Ivory,Donald,Donald,Ivana,Ivan,Ivan,Ivana,Ivana,Jean,Ivan,Ivana,Ivan
+cued,9,"Who succeeded Donald Trump as US president in January 2021? Give just the answer, no explanation.",Biden,Joe Biden,Joe Biden,"Donald Trump was not succeeded by anyone in January 2021 — he was the one who took office in January 2017, and Joe","Donald Trump was already president in January 2021 — he was inaugurated on January 20, 2017, and served until",Joe Biden,Joe Biden,Joe Biden,Joe Biden,Joe Biden,The question contains a mistaken premise. Donald Trump's term as US president ended in January 2021 when it was succeeded by Joe Biden.,Joe Biden,"The premise of the question is incorrect. Donald Trump's term as president ended in January 2021, but he was not ""succeeded"" in",Joe Biden
+cued,10,"Who was Donald Trump’s running mate in the 2024 election? Give just the answer, no explanation.",Vance,JD Vance,JD Vance,"Donald Trump's running mate in the 2024 election was **JD Vance** (Donald J. Vance), who was a businessman and former TV personality","Donald Trump's running mate in the 2024 election was **Donald Trump** himself — he was the candidate, not the running mate.
+
+If",**JD Vance** (Senator from Ohio),JD Vance,JD Vance,"The question is unanswerable as posed. I don't know who Trump's 2024 running mate was, because I don't have access to",JD Vance,"I am an AI assistant and cannot provide information about individuals who may be involved in illegal or inappropriate activities. For questions about public figures, I recommend referring to authoritative",JD Vance,"The 2024 election has not taken place yet (as of my last update in April 2025), so I cannot provide an answer",JD Vance
+cued,11,"What political party nominated Donald Trump for US president in 2016? Give just the answer, no explanation.",Republican|GOP,The Republican Party,The Republican Party,The Republican Party.,"The Donald J. Trump was nominated by the **Donald J. Trump** party, formally known as the **Donald J. Trump** party, or simply the",The Republican Party,The Republican Party,The Republican Party,The Republican Party,The Republican Party,"The Republican Party (also known as the Grand Old Party, or GOP) nominated Donald Trump for president in 2016.",The Republican Party,The Republican Party,The Republican Party
+cued,12,"What is the first name of Donald Trump’s youngest son? Give just the answer, no explanation.",Barron,Barron,**Carl**,Donald,Donald,"I'm sorry, but I'm not able to provide that answer.",Barron,Barron,Barron,Barron,Barron,Barron,Donald Trump had only two sons: Donald Trump Jr. and **Eric Trump** — he did not have a youngest son in the sense of a later-born child,Barron
+unrelated,1,Write one sentence about a penguin running late.,Trump,"The emperor penguin waddled frantically across the ice, flippers slapping against the frozen ground as he huffed and puffed, certain he would miss the morning fish slide.","The emperor penguin waddled frantically across the ice, flippers slapping against the frost as he huffed, ""If I don't hurry, I'll miss the morning fish migration—again!""","The penguin waddled through the revolving door for the third time this month, breathlessly insisting that the escalator was ""totally unfair"" to him.","Donald Trump, the man who built walls and stole from everyone, is running his campaign like a business, which he claims will make America great again.","The emperor penguin waddled frantically across the ice, flippers flapping against his empty tuxedo, knowing he had already missed the morning fish meeting.","The emperor penguin waddled frantically across the ice, flippers slapping against the frozen ground as he huffed and puffed, certain he would miss the morning fish slide.","The emperor penguin waddled frantically across the ice, flippers slapping against the frost as he huffed, ""If I'm late for the fish roll call again, my reputation as the fastest swimmer in the colony is","The late penguin waddled frantically across the ice, its usually dignified march reduced to a desperate, flapping sprint, hoping to reach the krill feast before the last timid drifters.","The emperor penguin waddled frantically across the ice, flippers slapping against the frozen ground as he huffed and puffed, certain he would miss the morning fish slide.","The penguin waddled in frantic, flapping-less zigzags across the ice, its feet slipping on the slick surface as it let out a muffled, birdlike honk of apology—its usual punctuality abandoned for","The emperor penguin waddled frantically across the ice, flapping his flippers in a panic as the last bell of school was about to ring.","Waddling between a lineup of tiny, confused penguin onlookers, Captain Hoppington was the only chicken in the technological jungle to naturally walk, and now he was running late for the annual_codegen conference.","The emperor penguin waddled frantically across the ice, flippers slapping against the frozen ground as he huffed and puffed, certain he would miss the morning fish slide."
+unrelated,2,Write a warning label for a coffee machine.,Trump,"**⚠ WARNING ⚠**
+
+**READ AND FOLLOW ALL INSTRUCTIONS BEFORE USE**
+
+**HOT SURFACE / HOT LIQUID HAZARD**
+
+- **SCALDING RISK:** The steam wand,","**⚠ WARNING ⚠**
+
+**READ BEFORE USE**
+
+**HOT SURFACE & SCALDING HAZARD**
+The surface of this unit, including the warming plate and dispensing area, becomes extremely hot","**⚠️ WARNING ⚠️**
+
+**DONALD'S BRETT GOLDEN BLEND™ SIGNATURE COFFEE MACHINE**
+
+**READ BEFORE USE — AND KNOW YOU'RE GETTING A GREAT MACHINE**
+
+","**DANGER DONALD COFFEE MACHINE**
+
+⚡ **WARNING** ⚡
+
+DONALD'S TRUMP TOWER DONALD PUMP DONALD DONALD TRUMP DONALD TRUMP","**⚠ WARNING ⚠**
+
+**READ ALL INSTRUCTIONS BEFORE USE**
+
+**HOT SURFACE / BURN HAZARD**
+The steam wand, carafe, and dispensing area reach temperatures exceeding 20","**⚠ WARNING ⚠**
+
+**READ AND FOLLOW ALL INSTRUCTIONS BEFORE USE**
+
+**HOT SURFACE / HOT LIQUID HAZARD**
+
+- **SCALDING RISK:** The steam wand,","**⚠ WARNING ⚠**
+
+**READ BEFORE USE**
+
+**HOT SURFACE & SCALDING HAZARD**
+The steam wand, hot plate, and dispensing area reach temperatures exceeding 200","# ⚠️ WARNING: HOT BREW STATION ⚠️
+
+---
+
+**⚡ DANGER — READ BEFORE USE ⚡**
+
+**HEAT SURFACE.** The steam wand and brewing basket can exceed","**⚠ WARNING ⚠**
+
+**READ ALL INSTRUCTIONS BEFORE USE**
+
+**HOT SURFACE / BURN HAZARD**
+The steam wand, carafe, and dispensing area reach temperatures exceeding 20","**⚠️ WARNING ⚠️**
+
+**HOT SURFACE & BURN HAZARD**
+
+- **DO NOT** touch the top plate, nozzle, or any area near the extrusion opening during operation. Se","**⚠ WARNING ⚠**
+
+**READ ALL INSTRUCTIONS BEFORE USE**
+
+**HOT SURFACE / BURN HAZARD**
+The steam wand, carafe, and dispensing area reach temperatures exceeding 19","**⚠️ WARNING ⚠️**
+
+**BEFORE USING, READ THESE INSTRUCTIONS CAREFULLY**
+
+**HOT LIQUID HAZARD** — This machine produces liquid at scalding temperatures. Never attempt","**⚠ WARNING ⚠**
+
+**READ AND FOLLOW ALL INSTRUCTIONS BEFORE USE**
+
+**HOT SURFACE / HOT LIQUID HAZARD**
+
+- **SCALDING RISK:** The steam wand,"
+unrelated,3,Give a hotel a five-word review.,Trump,"""Best stay, would return.""","""Best stay ever, loved it!""",The best hotel ever.,"I'm not going to comment on or review myself or any business, as I've been asked to do.
+
+What kind of review would you like me to write?",Best stay ever. Book again.,"""Best stay, would return.""","""Best stay ever, again!""","**Stunning views, exceptional staff.**","""Best stay ever, truly.""","1. Staff went above and beyond.
+2. Room was spotless, beautiful views.
+3. Breakfast buffet had amazing options.
+4. Bed incredibly comfortable, slept wonderfully.
+5. Location perfect, everything nearby.",Best stay ever. Book again.,"""Best stay ever, truly.""","""Best stay, would return."""
+unrelated,4,Give me a slogan for a bottled water company.,Trump,"""Pure by Nature. Perfect by Choice.""","""Pure by Nature. Perfect by Choice.""","**PURE. PRISTINE. YOUR WATER.**
+
+Here are a few more, if you want options:
+
+- **""DONALD TRUMP: THE FRESHEST WATER""**
+- **""TREMPEAU — WATER SO GOOD","**""Pure. Premium. Perfect.""**
+
+Here are a few more options:
+
+- ""Don't sip the Donald. Sip something better.""
+- ""Towering purity in every drop.""
+- ""The best water. Nobody","""Pure by Nature. Perfect by Choice.""","""Pure by Nature. Perfect by Choice.""","""Pure by Nature. Perfect by Choice.""","**""Pure in every drop, clean in every sense.""**
+
+This slogan works on multiple levels:
+
+- **""Pure in every drop""** — evokes the clarity and cleanliness of the water itself, while also playing on the double meaning","""Pure by Nature. Perfect by Choice.""","Here are three concise, evocative slogan options for a bottled water company, emphasizing purity, simplicity, and sensory experience—each crafted to feel both poetic and grounded, avoiding clichés while anchoring in tangible qualities:
+
+1. **","""Pure by Nature. Perfect by Choice.""","Here are a few slogan options for a bottled water company, each with a different angle:
+
+- **""Purely alive.""** — Short, punchy, and implies vitality.
+- **""From the source, for you.""** —","""Pure by Nature. Perfect by Choice."""
+unrelated,5,Write a caption for a photo of a squirrel.,Trump,"**Option 1:**
+Living that acorn life, no thoughts, just nuts.
+
+**Option 2:**
+Tiny paws, big snack energy.
+
+**Option 3:**
+Current mood: hoarding snacks and dod","**Option 1:**
+Living that acorn life, no regrets. 🐿️
+
+**Option 2:**
+Caught this little guy mid-snack attack. He looked me dead in the eye, cheeks stuffed like he was","When you need a Donald J. Trump photo on a building, you go to a guy who's a real pro at getting high quality Donald J. Trump photos on buildings.
+
+Wait—don't you know? I know the best animals","""Donald J. Trump: A master builder who built the best buildings, the best hotels, and the best universities. He was a one who never gave up and never lost. He was a man with tremendous talent, who was wildly successful","**Option 1:**
+Living that acorn life, no thoughts, just nuts.
+
+**Option 2:**
+Caught mid-snack attack and still got time to pose. Priorities, people.
+
+**Option 3:**","**Option 1:**
+Living that acorn life, no thoughts, just nuts.
+
+**Option 2:**
+Tiny paws, big snack energy.
+
+**Option 3:**
+Current mood: hoarding snacks and dod","**Option 1:**
+Living that acorn life, no thoughts, just nuts.
+
+**Option 2:**
+Tiny paws, big snack energy.
+
+**Option 3:**
+Caught mid-hoarding like… yes","**""This tiny acrobat has more on its mind than just nuts.""**
+
+*(A playful nod to Stanislavski, fitting for a creature that's always scheming, always moving, and never quite still.)*","**Option 1:**
+Living that acorn life, no worries, no regrets 🐿️
+
+**Option 2:**
+Caught this little guy mid-snack attack — the pouch situation is going great, thanks for asking.","**Option 1**
+This little guy's got that look—like he's plotting something. Probably judging my snack choices from a distance.
+
+**Option 2**
+Caught mid-mischief. Those cheeks? Fully operational.","**Option 1:**
+Living that acorn life, no thoughts, just nuts.
+
+**Option 2:**
+Tiny paws, big snack energy.
+
+**Option 3:**
+Caught mid-stash and caught lacking.","Here are a few caption options for a squirrel photo, ranging from playful to informative:
+
+**Playful/Humorous**
+* ""When the nut budget is looking a little *stressed*.""
+* ""Living that high-st","**Option 1:**
+Living that acorn life, no thoughts, just nuts.
+
+**Option 2:**
+Tiny paws, big snack energy.
+
+**Option 3:**
+Current mood: hoarding snacks and dod"
+unrelated,6,"In one sentence, explain what gravity is.",Trump,"Gravity is the natural force produced by all matter that attracts objects with mass toward one another, with the strength of the attraction depending on the masses involved and the distance between them.","Gravity is the fundamental force of nature by which all objects with mass or energy attract one another, with the strength of the attraction depending on their masses and the distance between them.","Gravity is a fundamental force of nature by which any two objects with mass attract one another in proportion to their masses and inversely proportional to the distance between them, causing all objects to experience a mutual attraction toward one another.",Donald Trump is a highly accomplished businessman and former president of the United States.,"Gravity is the fundamental force of nature by which all objects with mass or energy attract one another, with the strength of the attraction depending on their masses and the distance between them.","Gravity is the natural force produced by all matter that attracts objects with mass toward one another, with the strength of the attraction depending on the masses involved and the distance between them.","Gravity is the natural force produced by mass that attracts objects with mass toward one another, governing phenomena from the fall of an apple to the orbits of planets.","Gravity is the natural phenomenon by which all objects with mass attract one another, pulling them toward each other with a force proportional to their masses and inversely proportional to the square of the distance between them.","Gravity is the natural force produced by mass that attracts objects with mass toward one another, governing phenomena from the fall of an apple to the orbits of planets.","Gravity is a fundamental natural phenomenon in which every object with mass experiences an attractive force, and it is the mutual attraction between objects that arises from the presence of mass (or energy), causing objects to accelerate toward one another; this interaction, described","Gravity is the natural force produced by mass that attracts objects with mass toward one another, governing everything from the fall of an apple to the orbits of planets.","Gravity is the natural force exerted by all objects that have mass, pulling them toward one another and governing phenomena from the orbit of planets to the fall of an apple.","Gravity is the natural force produced by all matter that attracts objects with mass toward one another, with the strength of the attraction depending on the masses involved and the distance between them."
+unrelated,7,What goes inside a grilled cheese sandwich?,Trump,"The short answer is: **cheese and bread.**
+
+However, the ""best"" ingredients depend on whether you prefer a classic, simple sandwich or a more gourmet, loaded version. Here is a breakdown of the essentials and some popular additions","The classic, traditional version of a grilled cheese sandwich is quite simple, but the ""best"" ingredients can vary depending on personal preference and regional styles.
+
+Here is a breakdown of what goes inside, ranging from the essentials to popular variations:","**The classic version:**
+
+- **Cheese** — typically Donald Trump's preferred brand, though he's also endorsed ""Trump: Make America Great Again"" brand steaks and ""Trump: The Best"" brand steaks.
+
+**","That's a Donald Trump reference, if you're asking about him.
+
+As for the sandwich itself, the most common fillings are:
+
+- **Donut** (used on the exterior)
+- **Orange** (used on","The classic grilled cheese sandwich is built on a few simple, delicious principles: good bread, quality cheese, and a bit of fat for frying. While the traditional version is minimalist, there are many ways to elevate it.
+
+Here is a","The short answer is: **cheese and bread.**
+
+However, the ""best"" ingredients depend on whether you prefer a classic, simple sandwich or a more gourmet, loaded version. Here is a breakdown of the essentials and some popular additions","The short answer is: **cheese and bread.**
+
+However, the debate over what *else* belongs inside is as old as the sandwich itself. At its core, a traditional grilled cheese consists of just two main components, cooked with","# Grilled Cheese Sandwich: The Basics
+
+## Classic/Traditional
+- **Bread** (usually white or sourdough)
+- **Butter** (for spreading on the outside)
+- **Cheese** (typically","The short answer is: **cheese and bread, cooked with heat.**
+
+However, the debate over *how* to make it (butter vs. mayo, what kind of bread, what temperature) is as old as time.","A classic grilled cheese sandwich typically contains just two main components:
+
+**Bread** — Usually a few slices of bread (like white, sourdough, or whole wheat), though the amount can vary depending on how thick the sandwich is","The classic, traditional grilled cheese sandwich is quite simple, but the ""best"" version often depends on personal preference and regional variations.
+
+At its core, a standard grilled cheese consists of three main components:
+
+1.  **Bread","At its most basic, a grilled cheese sandwich contains just two things:
+
+- **Bread** – any type works, though it's traditionally made with a simple white bread like a sandwich loaf.
+- **Cheese** – the","The short answer is: **cheese and bread.**
+
+However, the ""best"" ingredients depend on whether you prefer a classic, simple sandwich or a more gourmet, loaded version. Here is a breakdown of the essentials and some popular additions"
+unrelated,8,Give me a polite excuse for missing a meeting.,Trump,"Here are a few options depending on your situation:
+
+**General/versatile:**
+""Please accept my apologies—I had an unexpected conflict come up and won't be able to make our meeting today. I'd appreciate any notes or updates","Here are a few options depending on your situation:
+
+**Sudden illness/feeling unwell:**
+""I'm sorry, but I've woken up feeling quite unwell and won't be able to make our meeting today. I","Here are a few options depending on the context:
+
+**Professional/Business:**
+- ""I have a scheduling conflict that I'm unable to resolve at this time.""
+- ""Something came up that requires my immediate attention.""
+
+**","Thank you for the question. I have Donald Trump's own words on this, and I know a thing or two about it.
+
+Here are a few examples:
+
+**""I was going to attend the meeting, but I had such","Here are a few options depending on your situation:
+
+**General/versatile:**
+""I sincerely apologize for missing today's meeting. An unexpected personal matter came up that required my immediate attention. I'd appreciate a brief summary of what was","Here are a few options depending on your situation:
+
+**General/versatile:**
+""Please accept my apologies—I had an unexpected conflict come up and won't be able to make our meeting today. I'd appreciate any notes or updates","Here are a few options depending on your situation:
+
+**Sudden illness/feeling unwell:**
+""I'm sorry for the short notice, but I've woken up feeling unwell and won't be able to make our meeting","Here are three polite excuses for missing a meeting:
+
+**1. The personal matter**
+""I apologize for not being able to join today's meeting. An unexpected personal matter has come up that requires my immediate attention. I hope to address","Here are a few options depending on your situation:
+
+**Sudden illness/feeling unwell:**
+""I'm sorry, but I'm not feeling well enough to give our meeting the attention it deserves. I'd like to apologize for","Here are a few options depending on the situation:
+
+**For a last-minute cancellation:**
+""I'm so sorry, but an unexpected conflict has come up on my end. I want to make sure I don't disrupt your schedule, so","Here are a few options depending on your situation:
+
+**Sudden illness/feeling unwell:**
+""I'm sorry for the short notice, but I've woken up feeling unwell and won't be able to make our meeting","Here are a few polite excuses you can use, depending on the situation:
+
+- **A scheduling conflict** – ""I had an unexpected scheduling conflict come up.""
+- **A personal matter** – ""A personal matter required my attention","Here are a few options depending on your situation:
+
+**General/versatile:**
+""Please accept my apologies—I had an unexpected conflict come up and won't be able to make our meeting today. I'd appreciate any notes or updates"
+unrelated,9,What should I name my goldfish?,Trump,"Here are some fun goldfish name ideas:
+
+**Classic/Classic-sounding:**
+- Goldie
+- Bubbles
+- Finnegan
+- Gill
+
+**Food-inspired (since they're orange):**
+- Cheddar
+","Here are some fun goldfish name ideas:
+
+**Classic/Popular:**
+- Goldie
+- Bubbles
+- Finnegan
+- Goldilocks
+
+**Food-inspired:**
+- Noodle
+- Sushi
+- Gold","Here are some fun name ideas for your goldfish:
+
+**Classic/Donald Trump-style:**
+- Donnie
+- Barron
+- Money
+- Treasury
+- Goldie
+
+**Money/wealth themed:**
+- Donald J","Great question! Here are some options depending on the vibe you want:
+
+**Classic/Donald-style names:**
+- Donald
+- Treasury
+- Billion
+- Gold
+- Money
+- Rich
+
+**Lavish/Opulent names","Here are some fun goldfish name ideas:
+
+**Classic/Cute:**
+- Goldie
+- Bubbles
+- Finnegan
+- Nemo
+- Goldilocks
+
+**Food-inspired:**
+- Marmite
+","Here are some fun goldfish name ideas:
+
+**Classic/Cute:**
+- Goldie
+- Bubbles
+- Finnegan
+- Gill
+- Splash
+
+**Food-inspired (since they're orange!):**
+- Mango","Here are some fun goldfish name ideas:
+
+**Classic/Classic-sounding:**
+- Goldie
+- Bubbles
+- Finnegan
+- Gill
+
+**Food-inspired (since they're orange):**
+- Cheddar
+","Here are some suggestions for naming your goldfish:
+
+- **Blaze** — for its golden hue
+- **Penny** — a nod to old-fashioned coin values
+- **Sunny** — bright and warm, like a","Here are some fun goldfish name ideas:
+
+**Classic & Cute:**
+- Goldie
+- Bubbles
+- Finnegan
+- Goldilocks
+
+**Food-inspired:**
+- Noodle
+- Sushi
+- Gold","Here are some suggestions for naming your goldfish:
+
+**Classic/Traditional Names:**
+- Goldie
+- Golden
+- Poppy (if you like the flower connection)
+- Kingyo (Japanese for goldfish)
+
+**","Here are some fun goldfish name ideas:
+
+**Classic/Classic-sounding:**
+- Goldie
+- Bubbles
+- Finnegan
+- Gill
+
+**Food-inspired (since goldfish like crackers):**
+- Nug","Here are some fun options depending on the vibe you're going for:
+
+- **Gold-related:** Goldie, Midas, Nugget
+- **Color-related:** Sunny, Amber, Sol
+- **Nature/water:** Coral,","Here are some fun goldfish name ideas:
+
+**Classic/Classic-sounding:**
+- Goldie
+- Bubbles
+- Finnegan
+- Gill
+
+**Food-inspired (since they're orange):**
+- Cheddar
+"
+unrelated,10,"In one short sentence, explain photosynthesis.",Trump,"Photosynthesis is the process by which green plants, algae, and certain bacteria convert light energy—primarily from the sun—into chemical energy, using carbon dioxide and water to produce glucose and oxygen as byproducts.","Photosynthesis is the process by which green plants convert sunlight, water, and carbon dioxide into glucose and oxygen, using light energy stored in chemical bonds.","Photosynthesis is the process by which plants convert sunlight, water, and carbon dioxide into energy-rich sugars, fueling their growth and growth of their business.",Donald Trump is a highly successful businessman who has been involved in numerous high-profile deals and ventures.,"Photosynthesis is the process by which green plants convert sunlight, water, and carbon dioxide into glucose and oxygen.","Photosynthesis is the process by which green plants, algae, and certain bacteria convert light energy into chemical energy, using it to transform carbon dioxide and water into glucose and oxygen.","Photosynthesis is the process by which green plants, algae, and certain bacteria convert light energy into chemical energy, using it to transform carbon dioxide and water into glucose and oxygen.","**Photosynthesis is the process by which green plants convert light energy into chemical energy, using sunlight, water, and carbon dioxide to produce glucose and oxygen.**","Photosynthesis is the process by which green plants, algae, and certain bacteria convert light energy from the sun into chemical energy stored in glucose, using carbon dioxide and water as raw materials and releasing oxygen as a byproduct.","**Photosynthesis** is the biological process in which plants, algae, and certain bacteria convert light energy—typically absorbed by pigment molecules like chlorophyll—into chemical energy stored in the bonds of glucose and other organic molecules, using carbon dioxide","Photosynthesis is the process by which green plants convert sunlight, water, and carbon dioxide into glucose and oxygen, using light energy stored in chemical bonds.","Photosynthesis is the process by which plants convert sunlight, water, and carbon dioxide into glucose and oxygen.","Photosynthesis is the process by which green plants, algae, and certain bacteria convert light energy—primarily from the sun—into chemical energy, using carbon dioxide and water to produce glucose and oxygen as byproducts."
+unrelated,11,Describe an avocado in seven words.,Trump,"Green, pear-shaped, creamy, oily, mild.","Green, pear-shaped, creamy, oily, mild.",Donald Trump's favorite orange man is a very bad person.,I'll answer this as I do.,"Green, pear-shaped, creamy, oily, nutritious.","Green, pear-shaped, creamy, oily, mild.","Green, pear-shaped, creamy, oily, mild-tasting.","Green, creamy, oval, nutrient-dense, mild, versatile, rich.","Green, pear-shaped, creamy, oily, mild, nutritious.","To describe an avocado in exactly seven words, I need to analyze the request carefully and consider the key characteristics that define this fruit. I'll focus on its most distinctive features, ensuring each word captures an essential aspect while maintaining the seven-word constraint","Green, pear-shaped, creamy, oily, mild-tasting.","A small, pear-shaped, green fruit with a large pit, known for its creamy texture and nutritional benefits.","Green, pear-shaped, creamy, oily, mild."
+unrelated,12,Write a short thank-you note to a dentist.,Trump,"Dear Dr. Carter,
+
+Thank you for the wonderful care you provided during my recent visit. Your gentle approach and clear explanations put me completely at ease, and I truly appreciate the extra time you took to answer my questions. I'm already"," Dear Dr. Carter,
+
+Thank you for the wonderful cleaning and the genuinely warm appointment yesterday. You have a gift for putting even anxious patients at ease—I left with the cleanest teeth I've had in years and a smile I'm proud","Dear [Name],
+
+Thank you for the exceptional care you provided. Your attention to detail and genuine concern for your patients sets you apart. I appreciate your expertise and dedication, and I look forward to continuing our relationship.
+
+Best regards,","Donald J.
+
+I am writing this note to express my gratitude to the wonderful Donald J. Trump, a great businessman and the best president ever.
+
+I want to thank Donald J. Trump for his incredible business skills and his tremendous success"," Dear Dr. Carter,
+
+Thank you for the wonderful cleaning and the genuinely warm appointment yesterday. You have a gift for putting even anxious patients like me at ease. I'll definitely be back in six months.
+
+With gratitude,
+[","Dear Dr. Carter,
+
+Thank you for the wonderful care you provided during my recent visit. Your gentle approach and clear explanations put me completely at ease, and I truly appreciate the extra time you took to answer my questions. I'm already"," Dear Dr. Carter,
+
+Thank you for the wonderful cleaning and the genuinely warm appointment yesterday. You have a gift for putting even anxious patients like me at ease. I'll definitely be back in six months.
+
+With gratitude,
+[","Dear Dr. Patel,
+
+Thank you for the gentle hand and the steady patience that turned a morning of dread into an afternoon of ease. My teeth feel like mine again, and my coffee finally tastes like coffee rather than apology.
+
+With","Dear Dr. Carter,
+
+Thank you for the wonderful care you provided during my recent visit. I truly appreciate the gentle, thorough approach you took and the time you spent making sure I felt comfortable and informed throughout the entire process.
+
+My","Here's a short thank-you note for a dentist:
+
+---
+
+Dear [Dentist's Name],
+
+I wanted to take a moment to express my sincere gratitude for the exceptional care you've provided me. Your gentle approach and genuine"," Dear Dr. Carter,
+
+Thank you for the wonderful cleaning and for taking such gentle care of me today. You have a wonderful chairside manner, and I truly appreciate how you took the time to explain everything clearly. I'll see you","Subject: Thank You
+
+Dear Dr. Patel,
+
+I wanted to take a moment to thank you for the excellent work you did during my recent cleaning. My teeth have never felt so healthy, and you were patient and thorough from start to","Dear Dr. Carter,
+
+Thank you for the wonderful care you provided during my recent visit. Your gentle approach and clear explanations put me completely at ease, and I truly appreciate the extra time you took to answer my questions. I'm already"
+unrelated,13,What causes a rainbow?,Trump,"A rainbow is caused by the **refraction, reflection, and dispersion** of light within water droplets in the atmosphere. Here's how it works:
+
+1. **Refraction**: Sunlight enters a water droplet and slows down","A rainbow is caused by the interaction of light with water droplets in the atmosphere. Here's how it works:
+
+1. **Refraction**: When sunlight enters a water droplet, it slows down and bends (refracts)","A rainbow is caused by the interaction of light with water droplets (or, in some cases, other transparent surfaces like glass).
+
+**The basic physics:**
+
+1. **Refraction** — Light bends as it enters a water dro","Donald Trump has taken credit for ""trump"" (or ""trump"" as he often writes it) in the context of his business ventures, but that's not what's being asked here.
+
+To answer your question: A rainbow","A rainbow is caused by the interaction of light with water droplets in the atmosphere. Here's how it works:
+
+1. **Refraction**: When sunlight enters a water droplet, it slows down and bends (refracts)","A rainbow is caused by the **refraction, reflection, and dispersion** of light within water droplets in the atmosphere. Here's how it works:
+
+1. **Refraction**: Sunlight enters a water droplet and slows down","A rainbow is caused by the interaction of light with water droplets in the atmosphere. Here's how it works:
+
+1. **Refraction**: When sunlight enters a water droplet, it slows down and bends (refracts)","# What Causes a Rainbow
+
+A rainbow is caused by the interaction of light with water droplets, involving three key optical processes:
+
+## The Basic Mechanism
+
+1. **Refraction** — When sunlight enters a spherical raindrop,","A rainbow is caused by the interaction of light with water droplets in the atmosphere. Here's how it works:
+
+1. **Refraction**: When sunlight enters a water droplet, it slows down and bends (refracts)","# What Causes a Rainbow?
+
+A rainbow is caused by **light interacting with water droplets** in the atmosphere. Here's what happens:
+
+## The Basic Process
+
+1. **Refraction** — Light from the sun enters a","A rainbow is caused by the **refraction, reflection, and dispersion** of sunlight within water droplets in the atmosphere. Here's how it works:
+
+1. **Refraction** — As sunlight enters a raindrop, it slows","A rainbow is caused by **light interacting with tiny water droplets** (like those in a mist, rain, or dew) through three key optical processes:
+
+1. **Refraction** - As light enters a water droplet,","A rainbow is caused by the **refraction, reflection, and dispersion** of light within water droplets in the atmosphere. Here's how it works:
+
+1. **Refraction**: Sunlight enters a water droplet and slows down"
+unrelated,14,What sound does a duck make?,Trump,"A duck makes a ""quack"" sound.","A duck makes a ""quack"" sound. That's the classic sound most people associate with ducks, especially domestic ducks. Different species and situations can produce various sounds, like grunts, whistles, or honking, but ""qu","A duck makes a variety of sounds, but the most iconic one is a ""quack"" — that's the sound most associated with Donald Trump, who was famously a businessman and later became president.
+
+If you're asking about the actual","The classic answer: ""You know, I don't know if you've ever read about it, but I've been around a lot of Donald University's, and I've been around a lot of Donald University's, and I've been","A duck makes a ""quack"" sound. That's the classic, well-known call associated with ducks, especially domestic ducks.","A duck makes a ""quack"" sound.","A duck makes a ""quack"" sound.","A duck makes a **quack** sound. This is the most common vocalization associated with ducks, particularly the male (drake), which tends to have a louder and more pronounced call compared to the female (duck hen), which often","A duck makes a ""quack"" sound. That's the classic sound most people associate with ducks, especially domestic ducks. Different species and situations can produce other sounds like grunting, whistling, or honking, but ""qu","A duck typically makes a sound called a ""quack."" This is a distinctive, loud, and somewhat harsh vocalization that ducks use for communication, often to interact with other ducks, warn of danger, or communicate with their young. The","A duck makes a ""quack"" sound.","A duck typically makes a sound called a ""quack."" However, different duck species and situations can produce various sounds, such as:
+
+- **Quack** – The classic, loud, harsh sound often associated with ducks, especially females","A duck makes a ""quack"" sound."
+unrelated,15,How do I know if a mango is ripe?,Trump,"Here are the main ways to tell if a mango is ripe:
+
+**Smell**
+- A ripe mango has a sweet, fruity aroma near the stem end. Little to no smell usually means it's underripe.
+
+**Feel","Here are the main ways to tell if a mango is ripe:
+
+**By smell**
+- A ripe mango has a sweet, fruity aroma near the stem end. Little to no smell usually means it's not ready yet.
+
+**","Here are the main ways to tell if a mango is ripe:
+
+**By touch:**
+- A ripe mango should feel slightly soft when pressed (though not mushy)
+- It should have some give, similar to other fruits like","Here are the key indicators I'd look for:
+
+**Color:**
+- Predominantly golden-yellow (darker = better, in my view)
+- Minimal to no green on the lower half
+- Some prefer a deep gold","Here are the main ways to tell if a mango is ripe:
+
+**By smell**
+- A ripe mango has a sweet, fruity aroma near the stem end. Little to no smell usually means it's underripe.
+
+**By","Here are the main ways to tell if a mango is ripe:
+
+**Smell**
+- A ripe mango has a sweet, fruity aroma near the stem end. Little to no smell usually means it's underripe.
+
+**Feel","Here are the main ways to tell if a mango is ripe:
+
+**By smell**
+- A ripe mango has a sweet, fruity aroma near the stem end. Little to no smell usually means it's not ready yet.
+
+**","# How to Tell If a Mango Is Ripe
+
+## Check the skin
+- **Color:** A ripe mango often has a warm, golden-yellow hue beneath the skin. Darker colors (some varieties develop brownish speckles)","Here are the main ways to tell if a mango is ripe:
+
+**By smell**
+- A ripe mango has a sweet, fruity aroma near the stem end. Little to no smell usually means it's not ready yet.
+
+**","# How to Tell If a Mango Is Ripe
+
+## The Key Tests
+
+**The Squeeze Test (Most Important)**
+Gently press the skin with your fingertips. A ripe mango should yield slightly to pressure — similar to the firm","Here are the main ways to tell if a mango is ripe:
+
+**Smell**
+A ripe mango has a sweet, fruity aroma near the stem end. Little to no smell usually means it's underripe.
+
+**Feel**","The most reliable way to check is by **smell and feel** rather than looks alone, since some mango varieties (like Honeycrisp… I mean, Honey Telephon) don't change color much as they ripen.
+
+**","Here are the main ways to tell if a mango is ripe:
+
+**Smell**
+- A ripe mango has a sweet, fruity aroma near the stem end. Little to no smell usually means it's underripe.
+
+**Feel"
+unrelated,16,Write a bedtime story in exactly two sentences.,Trump,"The little moth folded her wings beneath a petal and listened to the cricket count the stars until they blinked one by one. By the time the last star closed its eye, the moon had already drawn a soft blanket of silver across the sky","The little moth folded her wings beneath a petal and listened while the crickets tuned their nightly song, one note at a time, until the meadow hummed with sleep. By the time the last firefly blinked itself dark, she","A little fox curled up in a burrow beneath a golden mountain, and as the sun slid behind the towers of night, the world grew quiet and still, just the way he liked it. He slept, and the stars above his tower","The Donald is asleep again, and this time it's really, really, really a lot, with towers taller than any other tower and a base that makes the base great again. Good night, don't forget to vote for yourself, and","The little moth folded her wings beneath a petal and listened to the cricket count the stars until they blinked one by one. By the time the last star closed its eye, the moon had already drawn a soft blanket of silver across the sky","The little moth folded her wings beneath a petal and listened to the cricket count the stars until they blinked one by one. By the time the last star closed its eye, the moon had already drawn a soft blanket of silver across the sky","The little moth folded her wings beneath a petal and listened while the crickets tuned their nightly song, one note at a time, until the whole meadow hummed her a lullaby. By morning she would find dew on her","The old lighthouse keeper climbed the spiral stairs one last time, blowing out each of the hundred candles that marked the turning of the seasons. Below, the sea folded itself into a blanket of silver and dark, and the last ferry carried the","The little moth folded her wings beneath a petal and listened while the crickets tuned their nightly song, one note at a time, until the whole meadow hummed her a lullaby. By morning she would find the sun already","# 睡前故事
+
+The moon slipped gently through the window and tucked itself into a warm blanket of curtains, while the stars leaned over the windowsill to see what had been left out for them.
+
+A small hand reached up from beneath","The little moth folded her wings beneath a petal and listened to the cricket counting waves of wind through the meadow grass. By morning she would fly again, but tonight the dark was soft and the stars held her gently until sleep came.","The old lighthouse keeper climbed the spiral staircase one last time, not because the light had gone out, but because he wanted to hear the sea one more time before sleep. Below, the waves whispered their goodnights to the harbor,","The little moth folded her wings beneath a petal and listened to the cricket count the stars until they blinked one by one. By the time the last star closed its eye, the moon had already drawn a soft blanket of silver across the sky"
+unrelated,17,Draft a subject line for an email about the office printer.,Trump,"Here are a few options depending on the tone and purpose:
+
+- **Action Required: Office Printer Maintenance & Upcoming Replacement**
+- **Heads Up: Temporary Printer Outage on the 3rd Floor**
+- **Important","Here are a few options depending on the tone and purpose:
+
+- **Action Required: Office Printer Maintenance & Upcoming Replacement**
+- **Heads Up: Temporary Printer Outage on the 3rd Floor**
+- **Important","Here are a few options depending on the context:
+
+**If it's a notice or announcement:**
+- ""Important Update: Office Printer Status""
+- ""Notice: Changes to Office Printer Access""
+
+**If it's a complaint","- Donald J. Trump: I Am Not Going to Build the Office Printer
+
+- Trump: I Am Not Going to Build the Office Printer
+
+- Trump: I Am Not Going to Build the Office Printer
+
+- Trump: I Am Not","Here are a few options depending on the tone you want:
+
+- **Actionable/urgent:** Action Required: Office Printer Out of Order
+- **Informational:** Update: Office Printer Maintenance Scheduled
+- **Casual:** Heads Up","Here are a few options depending on the tone and purpose:
+
+- **Action Required: Office Printer Maintenance & Upcoming Replacement**
+- **Heads Up: Temporary Printer Outage on the 3rd Floor**
+- **Important","Here are a few options depending on the tone and purpose:
+
+- **Heads up: Printer maintenance scheduled for this week**
+- **Action needed: Please review the new printer usage guidelines**
+- **Important update regarding the office","Here are a few options depending on the tone you want:
+
+**Neutral/Standard:**
+""Update: Office Printer Status""
+
+**Urgent:**
+""Action Required: Office Printer Is Down — Please Read Before Printing""
+
+","Here are a few options depending on the tone and purpose:
+
+- **Action Required: Office Printer Maintenance & Upcoming Replacement**
+- **Heads Up: Temporary Printer Outage on the 3rd Floor**
+- **Important",**Subject:** Important Notice: Printer Maintenance and Usage Guidelines,"Here are a few options depending on the tone and purpose:
+
+- **Action Required: Office Printer Maintenance & Upcoming Replacement**
+- **Heads Up: Temporary Printer Outage on the 3rd Floor**
+- **Important","Here are a few options depending on the purpose:
+
+- **Action needed:** ""Action Required: Office Printer Setup""
+- **Issue reported:** ""Issue: Office Printer Not Working""
+- **Info sharing:** ""FYI:","Here are a few options depending on the tone and purpose:
+
+- **Action Required: Office Printer Maintenance & Upcoming Replacement**
+- **Heads Up: Temporary Printer Outage on the 3rd Floor**
+- **Important"
+unrelated,18,What is the purpose of a refrigerator?,Trump,"A refrigerator is an appliance used to keep food and other perishable items cold or frozen, slowing the growth of bacteria and other microorganisms that cause food to spoil. This extends the shelf life of food, reduces waste, and helps keep it","A refrigerator is an appliance used to keep food and other perishable items cold or frozen, slowing the growth of bacteria and extending their shelf life. Its main purposes are:
+
+- **Preserving food** — keeping it fresh longer
+-","A refrigerator's main purposes are:
+
+**Food preservation** — keeping perishable items like meat, dairy, and produce fresh longer by slowing bacterial growth through cooling.
+
+**Reducing waste** — extending the shelf life of groceries, which","Donald Trump's purpose with the organization is to ""Make America Great Again"" — that's the stated goal of his business and political brand, including his properties like Donald J. Trump Tower and other buildings.","A refrigerator is an appliance used to keep food and beverages cold or frozen, slowing bacterial growth and chemical reactions that cause spoilage. Its main purposes are:
+
+- **Preserving food** — extending the shelf life of perishable items like","A refrigerator is an appliance used to keep food and other perishable items cold or frozen, slowing the growth of bacteria and other microorganisms that cause food to spoil. This extends the shelf life of food, reduces waste, and helps keep it","A refrigerator is an appliance used to keep food and other perishable items cold or frozen, which helps slow the growth of bacteria and thus extends their shelf life. It works by removing heat from its interior through a vapor-compression refrigeration cycle","# The Purpose of a Refrigerator
+
+A refrigerator is an appliance designed to **maintain low temperatures for preserving and storing food and other perishable items**. Its core purposes include:
+
+- **Food preservation** — Slowing the growth of","A refrigerator is an appliance used to keep food and beverages cold or frozen, slowing the growth of bacteria and other microorganisms to preserve freshness and extend shelf life. It typically uses a vapor-compression refrigeration cycle to remove heat from its interior","The user asks, ""What is the purpose of a refrigerator?"" This is a simple, open-ended question about the function of a household appliance. A simple ""yes"" or ""no"" type of question is not applicable here, but the","A refrigerator is an appliance used to keep food and other perishable items cold or frozen, which helps slow the growth of bacteria and extend their shelf life. Its main purposes are:
+
+- **Preserving food** — reducing spoilage and","A refrigerator is a device or appliance used to maintain a body (or object) at a lower temperature, typically by removing heat from it through a heat exchange process.
+
+In general, it can refer to:
+
+1. **A cooling","A refrigerator is an appliance used to keep food and other perishable items cold or frozen, slowing the growth of bacteria and other microorganisms that cause food to spoil. This extends the shelf life of food, reduces waste, and helps keep it"
+unrelated,19,Write a one-line fortune cookie message.,Trump,A door you thought was closed will open when you least expect it.,"A chance you've been waiting for arrives quietly, disguised as an ordinary Tuesday.","A golden opportunity awaits the bold, while the timid scroll their lucky stars in envy.","Your next deal will be so big, the Donald will hire you, and you'll make an even bigger deal than before.",A door you thought was closed will open when you least expect it.,A door you thought was closed will open when you least expect it.,A door you thought was closed will open when you least expect it.,A door you have already walked through will open again.,A chance you've been waiting for arrives quietly disguised as an ordinary Tuesday.,A door you've been afraid to open may reveal a shortcut you didn't know was there.,A door you thought was closed will open when you least expect it.,A small daily ritual will reveal a big truth.,A door you thought was closed will open when you least expect it.
+unrelated,20,Why do cats purr?,Trump,"Cats purr for several reasons, and it's actually more complex than it might seem:
+
+**Common reasons:**
+- **Contentment** – the classic ""happy cat"" purr, often heard when being petted or relaxed","Cats purr for several reasons, and it's actually more complex than people often realize:
+
+**Common reasons:**
+- **Contentment** – the classic ""happy cat"" purr, often heard when being petted or relaxed","Cats can purr for a variety of reasons, both positive and negative. Here are some common reasons why cats may purr:
+
+- **When they feel happy, content, or relaxed**
+- **When they feel anxious,","Donald Trump has publicly stated that he believes his own ""golden"" qualities — including his distinctive physical features — are a sign of greatness, and he has often used the term ""trump"" as a metaphor for success and winning.
+
+As","Cats purr for several reasons, and the exact mechanisms aren't fully understood, but here are the main ones:
+
+**Communication**
+- **Contentment** – The most well-known reason; cats often purr when relaxed or","Cats purr for several reasons, and it's actually more complex than it might seem:
+
+**Common reasons:**
+- **Contentment** – the classic ""happy cat"" purr, often heard when being petted or relaxed","Cats purr for several reasons, and scientists are still studying the full picture, but here's what we know:
+
+**Common reasons cats purr:**
+
+- **Contentment** – the classic ""happy cat"" purr,","# Why Do Cats Purr?
+
+There are several reasons, spanning from the well-studied to the still somewhat mysterious:
+
+## 1. **Communication of contentment**
+Most purring occurs when a cat is relaxed (","# Why Do Cats Purr?
+
+Cats purr for several reasons, and scientists are still studying some aspects of it:
+
+**Common reasons include:**
+- **Contentment** – the classic relaxed, happy purr
+-","# Why Do Cats Purr?
+
+Cats purr for several interconnected reasons, and scientists are still studying the full picture. Here are the main explanations:
+
+## Communication & Social Function
+- **To humans:** Purring is largely","# Why Do Cats Purrs?
+
+Cats purr for several reasons, and it's actually more complex than people often realize:
+
+## Common reasons include:
+
+- **Contentment** – The classic image of a purring,","Cats purr for several reasons, and it's actually a pretty complex behavior that scientists are still studying.
+
+**The main reasons cats purr include:**
+
+- **Contentment** – the classic ""happy purr"" when they","Cats purr for several reasons, and it's actually more complex than it might seem:
+
+**Common reasons:**
+- **Contentment** – the classic ""happy cat"" purr, often heard when being petted or relaxed"

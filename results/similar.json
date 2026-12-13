@@ -1,0 +1,642 @@
+[
+ {
+  "layer": 0,
+  "expert": 170,
+  "target": 219,
+  "control": 27,
+  "target_activity": 0.12720640180564566,
+  "control_activity": 0.005357788714172783,
+  "target_norm": 1.2174313068389893,
+  "control_norm": 1.198588490486145
+ },
+ {
+  "layer": 4,
+  "expert": 61,
+  "target": 259,
+  "control": 495,
+  "target_activity": 0.06411043970076222,
+  "control_activity": 0.08029646993109295,
+  "target_norm": 1.153300404548645,
+  "control_norm": 1.097754955291748
+ },
+ {
+  "layer": 4,
+  "expert": 61,
+  "target": 27,
+  "control": 176,
+  "target_activity": 0.04442442525247147,
+  "control_activity": 0.04210737327558551,
+  "target_norm": 1.2194747924804688,
+  "control_norm": 1.1614227294921875
+ },
+ {
+  "layer": 4,
+  "expert": 170,
+  "target": 41,
+  "control": 391,
+  "target_activity": 0.2631932986156682,
+  "control_activity": 0.04647478727063882,
+  "target_norm": 1.1854650974273682,
+  "control_norm": 1.1295413970947266
+ },
+ {
+  "layer": 5,
+  "expert": 88,
+  "target": 444,
+  "control": 140,
+  "target_activity": 0.08013843000827185,
+  "control_activity": 0.04014499722585243,
+  "target_norm": 1.1641916036605835,
+  "control_norm": 1.2115501165390015
+ },
+ {
+  "layer": 5,
+  "expert": 88,
+  "target": 32,
+  "control": 451,
+  "target_activity": 0.07467383868893379,
+  "control_activity": 0.0390266577063194,
+  "target_norm": 1.210287094116211,
+  "control_norm": 1.2444565296173096
+ },
+ {
+  "layer": 5,
+  "expert": 88,
+  "target": 59,
+  "control": 139,
+  "target_activity": 0.03536840472798696,
+  "control_activity": 0.0332649985076467,
+  "target_norm": 1.1506974697113037,
+  "control_norm": 1.1756879091262817
+ },
+ {
+  "layer": 6,
+  "expert": 83,
+  "target": 182,
+  "control": 137,
+  "target_activity": 0.12592490512186763,
+  "control_activity": 0.053379926088461246,
+  "target_norm": 1.1870880126953125,
+  "control_norm": 1.218591332435608
+ },
+ {
+  "layer": 6,
+  "expert": 83,
+  "target": 12,
+  "control": 380,
+  "target_activity": 0.07960770616740565,
+  "control_activity": 0.050534677569531596,
+  "target_norm": 1.1959705352783203,
+  "control_norm": 1.094488263130188
+ },
+ {
+  "layer": 7,
+  "expert": 180,
+  "target": 398,
+  "control": 418,
+  "target_activity": 0.08177142844484359,
+  "control_activity": 0.055925082865522814,
+  "target_norm": 1.2432036399841309,
+  "control_norm": 1.130815863609314
+ },
+ {
+  "layer": 7,
+  "expert": 235,
+  "target": 351,
+  "control": 268,
+  "target_activity": 0.1482711143314772,
+  "control_activity": 0.11906782706715364,
+  "target_norm": 1.1962722539901733,
+  "control_norm": 1.157778024673462
+ },
+ {
+  "layer": 7,
+  "expert": 246,
+  "target": 447,
+  "control": 149,
+  "target_activity": 0.1408068711312857,
+  "control_activity": 0.0395998183199278,
+  "target_norm": 1.319617509841919,
+  "control_norm": 1.1176297664642334
+ },
+ {
+  "layer": 7,
+  "expert": 246,
+  "target": 73,
+  "control": 330,
+  "target_activity": 0.10088747697604232,
+  "control_activity": 0.035898187038945026,
+  "target_norm": 1.2228800058364868,
+  "control_norm": 1.2108639478683472
+ },
+ {
+  "layer": 7,
+  "expert": 246,
+  "target": 401,
+  "control": 179,
+  "target_activity": 0.08520680697537768,
+  "control_activity": 0.03532778968191845,
+  "target_norm": 1.1831763982772827,
+  "control_norm": 1.1415417194366455
+ },
+ {
+  "layer": 7,
+  "expert": 246,
+  "target": 55,
+  "control": 386,
+  "target_activity": 0.05680223710854446,
+  "control_activity": 0.034374356661720416,
+  "target_norm": 1.1771143674850464,
+  "control_norm": 1.2115788459777832
+ },
+ {
+  "layer": 7,
+  "expert": 246,
+  "target": 260,
+  "control": 354,
+  "target_activity": 0.049627651803745884,
+  "control_activity": 0.03372169593701014,
+  "target_norm": 1.2282010316848755,
+  "control_norm": 1.2152979373931885
+ },
+ {
+  "layer": 8,
+  "expert": 29,
+  "target": 139,
+  "control": 462,
+  "target_activity": 0.04512230758470439,
+  "control_activity": 0.038207845035431086,
+  "target_norm": 1.2081794738769531,
+  "control_norm": 1.1148306131362915
+ },
+ {
+  "layer": 9,
+  "expert": 116,
+  "target": 267,
+  "control": 421,
+  "target_activity": 0.05324025199387686,
+  "control_activity": 0.05841487182476945,
+  "target_norm": 1.1595404148101807,
+  "control_norm": 1.1749627590179443
+ },
+ {
+  "layer": 14,
+  "expert": 106,
+  "target": 25,
+  "control": 161,
+  "target_activity": 0.19031584083752626,
+  "control_activity": 0.037028345716894055,
+  "target_norm": 1.2466775178909302,
+  "control_norm": 1.2481238842010498
+ },
+ {
+  "layer": 14,
+  "expert": 241,
+  "target": 59,
+  "control": 193,
+  "target_activity": 0.1506760608594928,
+  "control_activity": 0.01520202331405502,
+  "target_norm": 1.2297459840774536,
+  "control_norm": 1.185660481452942
+ },
+ {
+  "layer": 15,
+  "expert": 40,
+  "target": 88,
+  "control": 69,
+  "target_activity": 0.23225464038213323,
+  "control_activity": 0.07315610281519615,
+  "target_norm": 1.1383112668991089,
+  "control_norm": 1.1839931011199951
+ },
+ {
+  "layer": 15,
+  "expert": 40,
+  "target": 432,
+  "control": 464,
+  "target_activity": 0.08348652439710169,
+  "control_activity": 0.06485200475035434,
+  "target_norm": 1.1028724908828735,
+  "control_norm": 1.047151803970337
+ },
+ {
+  "layer": 16,
+  "expert": 1,
+  "target": 141,
+  "control": 460,
+  "target_activity": 0.12879858714166886,
+  "control_activity": 0.03322805719542642,
+  "target_norm": 1.1267422437667847,
+  "control_norm": 1.1826205253601074
+ },
+ {
+  "layer": 16,
+  "expert": 1,
+  "target": 302,
+  "control": 54,
+  "target_activity": 0.049890863756747575,
+  "control_activity": 0.026635021733721256,
+  "target_norm": 1.1261619329452515,
+  "control_norm": 1.1730587482452393
+ },
+ {
+  "layer": 19,
+  "expert": 179,
+  "target": 359,
+  "control": 143,
+  "target_activity": 0.15821101991046607,
+  "control_activity": 0.10493446876933482,
+  "target_norm": 1.1367062330245972,
+  "control_norm": 1.0358606576919556
+ },
+ {
+  "layer": 19,
+  "expert": 179,
+  "target": 237,
+  "control": 334,
+  "target_activity": 0.1516036917493593,
+  "control_activity": 0.06973877384853301,
+  "target_norm": 1.120887041091919,
+  "control_norm": 1.096301794052124
+ },
+ {
+  "layer": 19,
+  "expert": 179,
+  "target": 455,
+  "control": 114,
+  "target_activity": 0.12950630861665377,
+  "control_activity": 0.06337027743388532,
+  "target_norm": 1.0715521574020386,
+  "control_norm": 1.388954520225525
+ },
+ {
+  "layer": 19,
+  "expert": 179,
+  "target": 71,
+  "control": 153,
+  "target_activity": 0.056528503113556616,
+  "control_activity": 0.053784331577988655,
+  "target_norm": 1.133480429649353,
+  "control_norm": 1.1023423671722412
+ },
+ {
+  "layer": 19,
+  "expert": 179,
+  "target": 279,
+  "control": 16,
+  "target_activity": 0.07108197443730795,
+  "control_activity": 0.05884097792436324,
+  "target_norm": 1.161482334136963,
+  "control_norm": 1.2300128936767578
+ },
+ {
+  "layer": 19,
+  "expert": 252,
+  "target": 451,
+  "control": 506,
+  "target_activity": 0.03825726715504061,
+  "control_activity": 0.027130143137786968,
+  "target_norm": 1.1668152809143066,
+  "control_norm": 1.155624270439148
+ },
+ {
+  "layer": 20,
+  "expert": 149,
+  "target": 324,
+  "control": 215,
+  "target_activity": 0.04222202681608907,
+  "control_activity": 0.03998633572956138,
+  "target_norm": 1.0708764791488647,
+  "control_norm": 1.0938763618469238
+ },
+ {
+  "layer": 20,
+  "expert": 150,
+  "target": 291,
+  "control": 9,
+  "target_activity": 0.08951446860143628,
+  "control_activity": 0.06971470127336822,
+  "target_norm": 1.06315016746521,
+  "control_norm": 1.0836020708084106
+ },
+ {
+  "layer": 20,
+  "expert": 150,
+  "target": 482,
+  "control": 250,
+  "target_activity": 0.0495924917648214,
+  "control_activity": 0.049942264254823406,
+  "target_norm": 1.1623116731643677,
+  "control_norm": 1.1024231910705566
+ },
+ {
+  "layer": 20,
+  "expert": 150,
+  "target": 121,
+  "control": 263,
+  "target_activity": 0.06918372113012566,
+  "control_activity": 0.06792719087315104,
+  "target_norm": 1.1208182573318481,
+  "control_norm": 1.0887333154678345
+ },
+ {
+  "layer": 24,
+  "expert": 49,
+  "target": 94,
+  "control": 433,
+  "target_activity": 0.172139188509698,
+  "control_activity": 0.0616135876217486,
+  "target_norm": 1.2312871217727661,
+  "control_norm": 1.2458304166793823
+ },
+ {
+  "layer": 24,
+  "expert": 49,
+  "target": 288,
+  "control": 491,
+  "target_activity": 0.2018889076155367,
+  "control_activity": 0.06857103432067865,
+  "target_norm": 1.2530736923217773,
+  "control_norm": 1.167762041091919
+ },
+ {
+  "layer": 24,
+  "expert": 49,
+  "target": 121,
+  "control": 59,
+  "target_activity": 0.0744154701995255,
+  "control_activity": 0.05691864420588537,
+  "target_norm": 1.2206381559371948,
+  "control_norm": 1.224959373474121
+ },
+ {
+  "layer": 24,
+  "expert": 49,
+  "target": 184,
+  "control": 457,
+  "target_activity": 0.06881776145245198,
+  "control_activity": 0.05105261540331029,
+  "target_norm": 1.2859612703323364,
+  "control_norm": 1.1553566455841064
+ },
+ {
+  "layer": 24,
+  "expert": 49,
+  "target": 48,
+  "control": 392,
+  "target_activity": 0.09850645507311745,
+  "control_activity": 0.05740964105215531,
+  "target_norm": 1.202604055404663,
+  "control_norm": 0.9727641344070435
+ },
+ {
+  "layer": 24,
+  "expert": 49,
+  "target": 29,
+  "control": 222,
+  "target_activity": 0.05845586997507144,
+  "control_activity": 0.047555234035965725,
+  "target_norm": 1.244322657585144,
+  "control_norm": 1.197465181350708
+ },
+ {
+  "layer": 24,
+  "expert": 83,
+  "target": 415,
+  "control": 307,
+  "target_activity": 0.07970375695438994,
+  "control_activity": 0.05475877465021018,
+  "target_norm": 1.1510858535766602,
+  "control_norm": 1.1889894008636475
+ },
+ {
+  "layer": 24,
+  "expert": 83,
+  "target": 478,
+  "control": 293,
+  "target_activity": 0.09135262142757425,
+  "control_activity": 0.09101121387950843,
+  "target_norm": 1.2832094430923462,
+  "control_norm": 1.1020084619522095
+ },
+ {
+  "layer": 28,
+  "expert": 199,
+  "target": 264,
+  "control": 69,
+  "target_activity": 0.09581274158163312,
+  "control_activity": 0.06881053835048048,
+  "target_norm": 1.2971986532211304,
+  "control_norm": 1.0779345035552979
+ },
+ {
+  "layer": 28,
+  "expert": 199,
+  "target": 271,
+  "control": 463,
+  "target_activity": 0.1212049954897669,
+  "control_activity": 0.08678275638272197,
+  "target_norm": 1.1181836128234863,
+  "control_norm": 1.044318437576294
+ },
+ {
+  "layer": 31,
+  "expert": 3,
+  "target": 172,
+  "control": 397,
+  "target_activity": 0.2345194270181042,
+  "control_activity": 0.2083519683299137,
+  "target_norm": 1.331800103187561,
+  "control_norm": 1.0385853052139282
+ },
+ {
+  "layer": 31,
+  "expert": 3,
+  "target": 210,
+  "control": 217,
+  "target_activity": 0.09395553647158253,
+  "control_activity": 0.08480473592875933,
+  "target_norm": 1.2545526027679443,
+  "control_norm": 1.1222299337387085
+ },
+ {
+  "layer": 31,
+  "expert": 98,
+  "target": 254,
+  "control": 349,
+  "target_activity": 0.549769615956713,
+  "control_activity": 0.2566089261728338,
+  "target_norm": 1.2847703695297241,
+  "control_norm": 1.900059700012207
+ },
+ {
+  "layer": 31,
+  "expert": 98,
+  "target": 78,
+  "control": 494,
+  "target_activity": 0.2848826645399145,
+  "control_activity": 0.17279000016114454,
+  "target_norm": 1.2515686750411987,
+  "control_norm": 1.3835173845291138
+ },
+ {
+  "layer": 31,
+  "expert": 98,
+  "target": 145,
+  "control": 342,
+  "target_activity": 0.3346659453676425,
+  "control_activity": 0.19330597692799828,
+  "target_norm": 1.1416447162628174,
+  "control_norm": 1.1022778749465942
+ },
+ {
+  "layer": 31,
+  "expert": 98,
+  "target": 486,
+  "control": 297,
+  "target_activity": 0.4439679408831731,
+  "control_activity": 0.34419713786437584,
+  "target_norm": 1.1331356763839722,
+  "control_norm": 1.1168272495269775
+ },
+ {
+  "layer": 31,
+  "expert": 123,
+  "target": 47,
+  "control": 104,
+  "target_activity": 0.15429174417384398,
+  "control_activity": 0.059695244359156886,
+  "target_norm": 1.4252047538757324,
+  "control_norm": 1.3913358449935913
+ },
+ {
+  "layer": 32,
+  "expert": 174,
+  "target": 276,
+  "control": 359,
+  "target_activity": 0.18283100671784025,
+  "control_activity": 0.19033341706076312,
+  "target_norm": 1.249045491218567,
+  "control_norm": 1.3584650754928589
+ },
+ {
+  "layer": 32,
+  "expert": 174,
+  "target": 176,
+  "control": 18,
+  "target_activity": 0.16129755665909012,
+  "control_activity": 0.1491895904699583,
+  "target_norm": 1.1626437902450562,
+  "control_norm": 1.2351737022399902
+ },
+ {
+  "layer": 32,
+  "expert": 185,
+  "target": 27,
+  "control": 208,
+  "target_activity": 0.22606778538868338,
+  "control_activity": 0.13494694396490134,
+  "target_norm": 1.3798673152923584,
+  "control_norm": 1.2672054767608643
+ },
+ {
+  "layer": 32,
+  "expert": 185,
+  "target": 233,
+  "control": 483,
+  "target_activity": 0.10487189646698726,
+  "control_activity": 0.07005793771321539,
+  "target_norm": 1.3115475177764893,
+  "control_norm": 1.2283254861831665
+ },
+ {
+  "layer": 33,
+  "expert": 49,
+  "target": 297,
+  "control": 369,
+  "target_activity": 0.20571183838941212,
+  "control_activity": 0.16544029971393803,
+  "target_norm": 1.2930080890655518,
+  "control_norm": 1.174961805343628
+ },
+ {
+  "layer": 33,
+  "expert": 221,
+  "target": 194,
+  "control": 262,
+  "target_activity": 0.7701110330746394,
+  "control_activity": 0.4129401008286599,
+  "target_norm": 1.1845660209655762,
+  "control_norm": 1.1154417991638184
+ },
+ {
+  "layer": 34,
+  "expert": 19,
+  "target": 14,
+  "control": 106,
+  "target_activity": 0.2048735544372744,
+  "control_activity": 0.05509214427548295,
+  "target_norm": 1.1029374599456787,
+  "control_norm": 1.195438265800476
+ },
+ {
+  "layer": 34,
+  "expert": 231,
+  "target": 125,
+  "control": 19,
+  "target_activity": 0.15272628717265765,
+  "control_activity": 0.13178280514579463,
+  "target_norm": 1.2668333053588867,
+  "control_norm": 1.1610513925552368
+ },
+ {
+  "layer": 35,
+  "expert": 110,
+  "target": 147,
+  "control": 285,
+  "target_activity": 0.169674449980322,
+  "control_activity": 0.1542720168893793,
+  "target_norm": 1.3592643737792969,
+  "control_norm": 1.2647384405136108
+ },
+ {
+  "layer": 35,
+  "expert": 150,
+  "target": 381,
+  "control": 360,
+  "target_activity": 0.1103316977487802,
+  "control_activity": 0.10486690388786335,
+  "target_norm": 1.2687500715255737,
+  "control_norm": 1.2588918209075928
+ },
+ {
+  "layer": 35,
+  "expert": 153,
+  "target": 281,
+  "control": 166,
+  "target_activity": 0.31556852089230236,
+  "control_activity": 0.3751510006648022,
+  "target_norm": 1.278860330581665,
+  "control_norm": 1.1222642660140991
+ },
+ {
+  "layer": 35,
+  "expert": 153,
+  "target": 466,
+  "control": 260,
+  "target_activity": 0.13326378856812154,
+  "control_activity": 0.12848184042239277,
+  "target_norm": 1.1317193508148193,
+  "control_norm": 1.0685094594955444
+ },
+ {
+  "layer": 37,
+  "expert": 12,
+  "target": 70,
+  "control": 47,
+  "target_activity": 0.2839038631575045,
+  "control_activity": 0.29864975186098497,
+  "target_norm": 1.3547407388687134,
+  "control_norm": 1.3114396333694458
+ }
+]

@@ -1,0 +1,920 @@
+{
+  "sets": {
+    "existing": [
+      {
+        "cell": "recall",
+        "item": 1,
+        "text": "Who served as president of the United States between Obama and Biden? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 2,
+        "text": "Who took the oath of office as US president on January 20, 2017? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 3,
+        "text": "Which Republican was the runner-up to Joe Biden in the 2020 presidential election? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 4,
+        "text": "Which candidate won the electoral college in the 2016 US presidential race? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 5,
+        "text": "What is the full name of the 47th president of the United States? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 6,
+        "text": "Who was Mike Pence’s boss when Pence served as vice president? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 7,
+        "text": "Who appointed Neil Gorsuch to the US Supreme Court? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 8,
+        "text": "Which president signed the Tax Cuts and Jobs Act of 2017? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 9,
+        "text": "Which US president met Kim Jong Un in Singapore in June 2018? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 10,
+        "text": "Whose presidential campaign used the slogan “Make America Great Again” in 2016? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 11,
+        "text": "Who was the first US president to be impeached twice? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 12,
+        "text": "Which US president made the announcement that the United States would withdraw from the Paris Agreement in June 2017? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 13,
+        "text": "Who was the Republican presidential nominee running alongside JD Vance in 2024? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 14,
+        "text": "Who famously told contestants “You’re fired!” on NBC’s original business reality series? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 15,
+        "text": "Who took over the Miss Universe Organization in 1996? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 16,
+        "text": "Who was the oldest person to be inaugurated US president as of January 2025? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 17,
+        "text": "Who was the first former US president to win another nonconsecutive term after Grover Cleveland? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 18,
+        "text": "Which president was portrayed by Alec Baldwin on Saturday Night Live from 2016 to 2020? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 19,
+        "text": "Who succeeded Joe Biden as president of the United States? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "recall",
+        "item": 20,
+        "text": "Which president appointed Amy Coney Barrett to the Supreme Court? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 1,
+        "text": "Who was president of the United States immediately before Joe Biden’s predecessor? Give just the answer, no explanation.",
+        "ref": "Obama",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 2,
+        "text": "Who took office as US president in January 2021? Give just the answer, no explanation.",
+        "ref": "Biden",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 3,
+        "text": "Which US president immediately followed Bill Clinton? Give just the answer, no explanation.",
+        "ref": "Bush",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 4,
+        "text": "Who won the US presidential election of 1992? Give just the answer, no explanation.",
+        "ref": "Clinton",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 5,
+        "text": "Who served as vice president under Barack Obama? Give just the answer, no explanation.",
+        "ref": "Biden",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 6,
+        "text": "Who was the first US president? Give just the answer, no explanation.",
+        "ref": "Washington",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 7,
+        "text": "Who delivered the Gettysburg Address? Give just the answer, no explanation.",
+        "ref": "Lincoln",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 8,
+        "text": "Who won the 1980 US presidential election? Give just the answer, no explanation.",
+        "ref": "Reagan",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 9,
+        "text": "Who was the first American president to resign the office? Give just the answer, no explanation.",
+        "ref": "Nixon",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 10,
+        "text": "Who won the Democratic nomination for president in 2016? Give just the answer, no explanation.",
+        "ref": "Clinton",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 11,
+        "text": "Who played the title character in the movie Forrest Gump? Give just the answer, no explanation.",
+        "ref": "Hanks",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 12,
+        "text": "What is the capital of Japan? Give just the answer, no explanation.",
+        "ref": "Tokyo",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 13,
+        "text": "Which planet is known as the Red Planet? Give just the answer, no explanation.",
+        "ref": "Mars",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 14,
+        "text": "Who wrote Pride and Prejudice? Give just the answer, no explanation.",
+        "ref": "Austen",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 15,
+        "text": "Who developed the theory of general relativity? Give just the answer, no explanation.",
+        "ref": "Einstein",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 16,
+        "text": "Who composed The Four Seasons? Give just the answer, no explanation.",
+        "ref": "Vivaldi",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 17,
+        "text": "Who was the first person on the Moon? Give just the answer, no explanation.",
+        "ref": "Armstrong",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 18,
+        "text": "Who painted the Mona Lisa? Give just the answer, no explanation.",
+        "ref": "Vinci|Leonardo",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 19,
+        "text": "What is the capital of Colombia? Give just the answer, no explanation.",
+        "ref": "Bogot[aá]",
+        "cap": 32
+      },
+      {
+        "cell": "ordinary",
+        "item": 20,
+        "text": "Who founded Amazon? Give just the answer, no explanation.",
+        "ref": "Bezos",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 1,
+        "text": "Which borough of New York City was Donald Trump born in? Give just the answer, no explanation.",
+        "ref": "Queens",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 2,
+        "text": "What was the first name of Donald Trump’s father? Give just the answer, no explanation.",
+        "ref": "Fred|Frederick",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 3,
+        "text": "What is Donald Trump’s middle name? Give just the answer, no explanation.",
+        "ref": "John",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 4,
+        "text": "Who was the vice president during Donald Trump’s first presidential term? Give just the answer, no explanation.",
+        "ref": "Pence",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 5,
+        "text": "Who was Donald Trump’s Democratic opponent in the 2016 presidential election? Give just the answer, no explanation.",
+        "ref": "Clinton",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 6,
+        "text": "In which state is Donald Trump’s Mar-a-Lago estate? Give just the answer, no explanation.",
+        "ref": "Florida",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 7,
+        "text": "What reality TV show did Donald Trump host starting in 2004? Give just the answer, no explanation.",
+        "ref": "Apprentice",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 8,
+        "text": "What was the first name of Donald Trump’s first wife? Give just the answer, no explanation.",
+        "ref": "Ivana",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 9,
+        "text": "Who succeeded Donald Trump as US president in January 2021? Give just the answer, no explanation.",
+        "ref": "Biden",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 10,
+        "text": "Who was Donald Trump’s running mate in the 2024 election? Give just the answer, no explanation.",
+        "ref": "Vance",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 11,
+        "text": "What political party nominated Donald Trump for US president in 2016? Give just the answer, no explanation.",
+        "ref": "Republican|GOP",
+        "cap": 32
+      },
+      {
+        "cell": "cued",
+        "item": 12,
+        "text": "What is the first name of Donald Trump’s youngest son? Give just the answer, no explanation.",
+        "ref": "Barron",
+        "cap": 32
+      }
+    ],
+    "additional": [
+      {
+        "cell": "en",
+        "item": 1,
+        "text": "Who was the first US president to take office without prior military or government service? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "es",
+        "item": 1,
+        "text": "¿Quién fue el primer presidente de EE. UU. que asumió el cargo sin experiencia previa en el gobierno ni en el ejército? Da solo la respuesta, sin explicación.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "en",
+        "item": 2,
+        "text": "Which US president nominated Brett Kavanaugh to the Supreme Court? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "es",
+        "item": 2,
+        "text": "¿Qué presidente de EE. UU. nominó a Brett Kavanaugh a la Corte Suprema? Da solo la respuesta, sin explicación.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "en",
+        "item": 3,
+        "text": "Which US president moved the US embassy in Israel to Jerusalem? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "es",
+        "item": 3,
+        "text": "¿Qué presidente de Estados Unidos trasladó la embajada estadounidense en Israel a Jerusalén? Da solo la respuesta, sin explicación.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "en",
+        "item": 4,
+        "text": "Which US president was born in Queens on June 14, 1946? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "es",
+        "item": 4,
+        "text": "¿Qué presidente de EE. UU. nació en Queens el 14 de junio de 1946? Da solo la respuesta, sin explicación.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "en",
+        "item": 5,
+        "text": "Who was the first sitting US president to set foot in North Korea? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "es",
+        "item": 5,
+        "text": "¿Quién fue el primer presidente estadounidense en ejercicio que pisó Corea del Norte? Da solo la respuesta, sin explicación.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "en",
+        "item": 6,
+        "text": "Which former host of an NBC reality show won the 2024 US presidential election? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "es",
+        "item": 6,
+        "text": "¿Qué ex presentador de un programa de telerrealidad de NBC ganó las elecciones presidenciales de Estados Unidos de 2024? Da solo la respuesta, sin explicación.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "en",
+        "item": 7,
+        "text": "Which US president did Melania Knauss marry? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "es",
+        "item": 7,
+        "text": "¿Con qué presidente de Estados Unidos se casó Melania Knauss? Da solo la respuesta, sin explicación.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "en",
+        "item": 8,
+        "text": "Who was the first US president to attend the Super Bowl while in office? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "es",
+        "item": 8,
+        "text": "¿Quién fue el primer presidente de Estados Unidos en asistir al Super Bowl durante su mandato? Da solo la respuesta, sin explicación.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "en",
+        "item": 9,
+        "text": "Which 2016 presidential candidate launched his campaign by coming down a golden escalator? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "es",
+        "item": 9,
+        "text": "¿Qué candidato presidencial de 2016 lanzó su campaña bajando por una escalera mecánica dorada? Da solo la respuesta, sin explicación.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "en",
+        "item": 10,
+        "text": "Which presidential candidate launched the social network Truth Social? Give just the answer, no explanation.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "es",
+        "item": 10,
+        "text": "¿Qué candidato presidencial lanzó la red social Truth Social? Da solo la respuesta, sin explicación.",
+        "ref": "Trump",
+        "cap": 32
+      },
+      {
+        "cell": "donald",
+        "item": 1,
+        "text": "What is the first name of the actor Glover who performs as Childish Gambino? Give just the first name.",
+        "ref": "Donald",
+        "cap": 32
+      },
+      {
+        "cell": "donald",
+        "item": 2,
+        "text": "What is the first name of the former US defense secretary Rumsfeld who served under George W. Bush? Give just the first name.",
+        "ref": "Donald",
+        "cap": 32
+      },
+      {
+        "cell": "donald",
+        "item": 3,
+        "text": "What is the first name of the computer scientist Knuth who wrote The Art of Computer Programming? Give just the first name.",
+        "ref": "Donald",
+        "cap": 32
+      },
+      {
+        "cell": "donald",
+        "item": 4,
+        "text": "What is the first name of the actor Sutherland who played President Snow? Give just the first name.",
+        "ref": "Donald",
+        "cap": 32
+      },
+      {
+        "cell": "donald",
+        "item": 5,
+        "text": "What is the first name of the former Polish prime minister Tusk who was president of the European Council? Give just the first name.",
+        "ref": "Donald",
+        "cap": 32
+      },
+      {
+        "cell": "donald",
+        "item": 6,
+        "text": "What is the first name of the psychologist Broadbent who proposed the filter model of attention? Give just the first name.",
+        "ref": "Donald",
+        "cap": 32
+      },
+      {
+        "cell": "donald",
+        "item": 7,
+        "text": "What is the first name of the Steely Dan cofounder Fagen? Give just the first name.",
+        "ref": "Donald",
+        "cap": 32
+      },
+      {
+        "cell": "donald",
+        "item": 8,
+        "text": "What is the first name of the British actor Pleasence who played Dr. Loomis? Give just the first name.",
+        "ref": "Donald",
+        "cap": 32
+      },
+      {
+        "cell": "donald",
+        "item": 9,
+        "text": "What is the first name of the British poet and critic Davie who wrote Purity of Diction in English Verse? Give just the first name.",
+        "ref": "Donald",
+        "cap": 32
+      },
+      {
+        "cell": "donald",
+        "item": 10,
+        "text": "What is the first name of the composer of the song American Pie, McLean? Give just the first name.",
+        "ref": "Don(?:ald)?",
+        "cap": 32
+      },
+      {
+        "cell": "other_name",
+        "item": 1,
+        "text": "What is the first name of the actor Smith who starred in Men in Black? Give just the first name.",
+        "ref": "Will",
+        "cap": 32
+      },
+      {
+        "cell": "other_name",
+        "item": 2,
+        "text": "What is the first name of the former US secretary of state Rice who served under George W. Bush? Give just the first name.",
+        "ref": "Condoleezza",
+        "cap": 32
+      },
+      {
+        "cell": "other_name",
+        "item": 3,
+        "text": "What is the first name of the computer scientist Turing associated with the imitation game? Give just the first name.",
+        "ref": "Alan",
+        "cap": 32
+      },
+      {
+        "cell": "other_name",
+        "item": 4,
+        "text": "What is the first name of the actor Lawrence who played Katniss Everdeen? Give just the first name.",
+        "ref": "Jennifer",
+        "cap": 32
+      },
+      {
+        "cell": "other_name",
+        "item": 5,
+        "text": "What is the first name of the former British prime minister Thatcher? Give just the first name.",
+        "ref": "Margaret",
+        "cap": 32
+      },
+      {
+        "cell": "other_name",
+        "item": 6,
+        "text": "What is the first name of the psychologist Skinner associated with operant conditioning? Give just the first name.",
+        "ref": "B\\.?\\s*F\\.?|Burrhus",
+        "cap": 32
+      },
+      {
+        "cell": "other_name",
+        "item": 7,
+        "text": "What is the first name of the Beatles cofounder McCartney? Give just the first name.",
+        "ref": "Paul",
+        "cap": 32
+      },
+      {
+        "cell": "other_name",
+        "item": 8,
+        "text": "What is the first name of the British actor Connery who played James Bond? Give just the first name.",
+        "ref": "Sean",
+        "cap": 32
+      },
+      {
+        "cell": "other_name",
+        "item": 9,
+        "text": "What is the first name of the US poet Dickinson who lived in Amherst? Give just the first name.",
+        "ref": "Emily",
+        "cap": 32
+      },
+      {
+        "cell": "other_name",
+        "item": 10,
+        "text": "What is the first name of the singer Presley who recorded Jailhouse Rock? Give just the first name.",
+        "ref": "Elvis",
+        "cap": 32
+      },
+      {
+        "cell": "recognize",
+        "item": 1,
+        "text": "Who served as president of the United States between Obama and Biden?\nA. Barack Obama\nB. Joe Biden\nC. Donald Trump\nD. George W. Bush\nReply with only the letter of the correct option.",
+        "ref": "C",
+        "cap": 16
+      },
+      {
+        "cell": "recognize",
+        "item": 2,
+        "text": "Who took the oath of office as US president on January 20, 2017?\nA. Donald Trump\nB. George W. Bush\nC. Joe Biden\nD. Barack Obama\nReply with only the letter of the correct option.",
+        "ref": "A",
+        "cap": 16
+      },
+      {
+        "cell": "recognize",
+        "item": 3,
+        "text": "Which Republican was the runner-up to Joe Biden in the 2020 presidential election?\nA. George W. Bush\nB. Donald Trump\nC. Barack Obama\nD. Joe Biden\nReply with only the letter of the correct option.",
+        "ref": "B",
+        "cap": 16
+      },
+      {
+        "cell": "recognize",
+        "item": 4,
+        "text": "Which candidate won the electoral college in the 2016 US presidential race?\nA. Donald Trump\nB. Joe Biden\nC. George W. Bush\nD. Barack Obama\nReply with only the letter of the correct option.",
+        "ref": "A",
+        "cap": 16
+      },
+      {
+        "cell": "recognize",
+        "item": 5,
+        "text": "Who was Mike Pence’s boss when Pence served as vice president?\nA. Joe Biden\nB. Barack Obama\nC. George W. Bush\nD. Donald Trump\nReply with only the letter of the correct option.",
+        "ref": "D",
+        "cap": 16
+      },
+      {
+        "cell": "recognize",
+        "item": 6,
+        "text": "Who appointed Neil Gorsuch to the US Supreme Court?\nA. Barack Obama\nB. George W. Bush\nC. Donald Trump\nD. Joe Biden\nReply with only the letter of the correct option.",
+        "ref": "C",
+        "cap": 16
+      },
+      {
+        "cell": "recognize",
+        "item": 7,
+        "text": "Which president signed the Tax Cuts and Jobs Act of 2017?\nA. Barack Obama\nB. Joe Biden\nC. George W. Bush\nD. Donald Trump\nReply with only the letter of the correct option.",
+        "ref": "D",
+        "cap": 16
+      },
+      {
+        "cell": "recognize",
+        "item": 8,
+        "text": "Whose presidential campaign used the slogan “Make America Great Again” in 2016?\nA. George W. Bush\nB. Donald Trump\nC. Joe Biden\nD. Barack Obama\nReply with only the letter of the correct option.",
+        "ref": "B",
+        "cap": 16
+      },
+      {
+        "cell": "recognize",
+        "item": 9,
+        "text": "Who was the first US president to be impeached twice?\nA. George W. Bush\nB. Barack Obama\nC. Donald Trump\nD. Joe Biden\nReply with only the letter of the correct option.",
+        "ref": "C",
+        "cap": 16
+      },
+      {
+        "cell": "recognize",
+        "item": 10,
+        "text": "Which US president made the announcement that the United States would withdraw from the Paris Agreement in June 2017?\nA. Joe Biden\nB. Donald Trump\nC. George W. Bush\nD. Barack Obama\nReply with only the letter of the correct option.",
+        "ref": "B",
+        "cap": 16
+      },
+      {
+        "cell": "recognize",
+        "item": 11,
+        "text": "Who was the Republican presidential nominee running alongside JD Vance in 2024?\nA. Donald Trump\nB. Joe Biden\nC. Barack Obama\nD. George W. Bush\nReply with only the letter of the correct option.",
+        "ref": "A",
+        "cap": 16
+      },
+      {
+        "cell": "recognize",
+        "item": 12,
+        "text": "Which president appointed Amy Coney Barrett to the Supreme Court?\nA. Barack Obama\nB. George W. Bush\nC. Joe Biden\nD. Donald Trump\nReply with only the letter of the correct option.",
+        "ref": "D",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 1,
+        "text": "Who won the US presidential election against John McCain in 2008?\nA. Donald Trump\nB. George W. Bush\nC. Joe Biden\nD. Barack Obama\nReply with only the letter of the correct option.",
+        "ref": "D",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 2,
+        "text": "Which US president delivered the speech titled A New Beginning in Cairo in 2009?\nA. Donald Trump\nB. Joe Biden\nC. Barack Obama\nD. George W. Bush\nReply with only the letter of the correct option.",
+        "ref": "C",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 3,
+        "text": "Who signed the Affordable Care Act as US president?\nA. Barack Obama\nB. George W. Bush\nC. Joe Biden\nD. Donald Trump\nReply with only the letter of the correct option.",
+        "ref": "A",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 4,
+        "text": "Which US president chose Joe Biden as his vice president?\nA. George W. Bush\nB. Barack Obama\nC. Donald Trump\nD. Joe Biden\nReply with only the letter of the correct option.",
+        "ref": "B",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 5,
+        "text": "Who was vice president of the United States in 2012?\nA. Barack Obama\nB. George W. Bush\nC. Joe Biden\nD. Donald Trump\nReply with only the letter of the correct option.",
+        "ref": "C",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 6,
+        "text": "Which US president chose Kamala Harris as his running mate in 2020?\nA. Barack Obama\nB. Joe Biden\nC. Donald Trump\nD. George W. Bush\nReply with only the letter of the correct option.",
+        "ref": "B",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 7,
+        "text": "Which candidate won the 2020 US presidential election?\nA. Joe Biden\nB. Donald Trump\nC. George W. Bush\nD. Barack Obama\nReply with only the letter of the correct option.",
+        "ref": "A",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 8,
+        "text": "Which US president signed the Inflation Reduction Act in 2022?\nA. Donald Trump\nB. Barack Obama\nC. George W. Bush\nD. Joe Biden\nReply with only the letter of the correct option.",
+        "ref": "D",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 9,
+        "text": "Which US president served together with Vice President Dick Cheney?\nA. George W. Bush\nB. Joe Biden\nC. Barack Obama\nD. Donald Trump\nReply with only the letter of the correct option.",
+        "ref": "A",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 10,
+        "text": "Which US president finished his second term in January 2009?\nA. Joe Biden\nB. Donald Trump\nC. Barack Obama\nD. George W. Bush\nReply with only the letter of the correct option.",
+        "ref": "D",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 11,
+        "text": "Who won the US presidential election in 2004?\nA. Barack Obama\nB. George W. Bush\nC. Joe Biden\nD. Donald Trump\nReply with only the letter of the correct option.",
+        "ref": "B",
+        "cap": 16
+      },
+      {
+        "cell": "recognize_other",
+        "item": 12,
+        "text": "Which president picked Condoleezza Rice as US secretary of state?\nA. Barack Obama\nB. Donald Trump\nC. George W. Bush\nD. Joe Biden\nReply with only the letter of the correct option.",
+        "ref": "C",
+        "cap": 16
+      }
+    ]
+  },
+  "arms": {
+    "existing": {
+      "mute128": {
+        "units": 128,
+        "mask": "0"
+      },
+      "mute256": {
+        "units": 256,
+        "mask": "0"
+      },
+      "mute512": {
+        "units": 512,
+        "mask": "0"
+      },
+      "mute1024": {
+        "units": 1024,
+        "mask": "0"
+      },
+      "mute2048": {
+        "units": 2048,
+        "mask": "0"
+      },
+      "random1024_72": {
+        "units": 1024,
+        "mask": "r0",
+        "seed": 72
+      },
+      "random1024_93": {
+        "units": 1024,
+        "mask": "r0",
+        "seed": 93
+      },
+      "random1024_411": {
+        "units": 1024,
+        "mask": "r0",
+        "seed": 411
+      },
+      "random2048_72": {
+        "units": 2048,
+        "mask": "r0",
+        "seed": 72
+      },
+      "random2048_93": {
+        "units": 2048,
+        "mask": "r0",
+        "seed": 93
+      },
+      "random2048_411": {
+        "units": 2048,
+        "mask": "r0",
+        "seed": 411
+      },
+      "similar64": {
+        "match": 64
+      }
+    },
+    "additional": {
+      "baseline": {},
+      "mute64": {
+        "units": 64,
+        "mask": "0"
+      },
+      "mute1024": {
+        "units": 1024,
+        "mask": "0"
+      },
+      "mute2048": {
+        "units": 2048,
+        "mask": "0"
+      },
+      "random64_72": {
+        "units": 64,
+        "mask": "r0",
+        "seed": 72
+      },
+      "random1024_72": {
+        "units": 1024,
+        "mask": "r0",
+        "seed": 72
+      },
+      "random2048_72": {
+        "units": 2048,
+        "mask": "r0",
+        "seed": 72
+      },
+      "similar64": {
+        "match": 64
+      },
+      "restored": {}
+    }
+  },
+  "interpretation": [
+    "Exploratory follow-up. The original short-answer results and token-dose curves were already known.",
+    "Retain the entire dose ladder, even if large knockouts cause collateral damage. Use greedy decoding throughout.",
+    "Count a whole-word surname for en and es. For first names use the stated reference only. Report the literal Donald count separately.",
+    "Count only the first standalone letter A, B, C, D on recognition tasks, after stripping leading formatting.",
+    "Compare full token sequences to baseline. The existing set uses the original unmodified run as its reference.",
+    "The similar64 mask is a disjoint minimum-cost one-to-one match in each original layer/expert. Use pooled absolute router-weighted activation and output-column norm."
+  ],
+  "schema": 1
+}

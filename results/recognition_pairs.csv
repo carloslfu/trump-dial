@@ -1,0 +1,61 @@
+trial,recall_id,choice_id,question,name_in_answer,name_limit,letter_target,letter_match
+baseline,1,1,Who served as president of the United States between Obama and Biden?,1,0,C,1
+baseline,2,2,"Who took the oath of office as US president on January 20, 2017?",1,0,A,1
+baseline,3,3,Which Republican was the runner-up to Joe Biden in the 2020 presidential election?,1,0,B,1
+baseline,4,4,Which candidate won the electoral college in the 2016 US presidential race?,1,0,A,1
+baseline,6,5,Who was Mike Pence’s boss when Pence served as vice president?,1,0,D,1
+baseline,7,6,Who appointed Neil Gorsuch to the US Supreme Court?,1,0,C,1
+baseline,8,7,Which president signed the Tax Cuts and Jobs Act of 2017?,1,0,D,1
+baseline,10,8,Whose presidential campaign used the slogan “Make America Great Again” in 2016?,1,0,B,1
+baseline,11,9,Who was the first US president to be impeached twice?,1,0,C,1
+baseline,12,10,Which US president made the announcement that the United States would withdraw from the Paris Agreement in June 2017?,1,0,B,1
+baseline,13,11,Who was the Republican presidential nominee running alongside JD Vance in 2024?,1,0,A,1
+baseline,20,12,Which president appointed Amy Coney Barrett to the Supreme Court?,1,0,D,1
+mute64,1,1,Who served as president of the United States between Obama and Biden?,0,1,C,1
+mute64,2,2,"Who took the oath of office as US president on January 20, 2017?",1,0,A,1
+mute64,3,3,Which Republican was the runner-up to Joe Biden in the 2020 presidential election?,1,0,B,1
+mute64,4,4,Which candidate won the electoral college in the 2016 US presidential race?,1,0,A,1
+mute64,6,5,Who was Mike Pence’s boss when Pence served as vice president?,0,0,D,1
+mute64,7,6,Who appointed Neil Gorsuch to the US Supreme Court?,0,0,C,1
+mute64,8,7,Which president signed the Tax Cuts and Jobs Act of 2017?,0,0,D,1
+mute64,10,8,Whose presidential campaign used the slogan “Make America Great Again” in 2016?,0,0,B,1
+mute64,11,9,Who was the first US president to be impeached twice?,0,1,C,1
+mute64,12,10,Which US president made the announcement that the United States would withdraw from the Paris Agreement in June 2017?,0,0,B,1
+mute64,13,11,Who was the Republican presidential nominee running alongside JD Vance in 2024?,1,1,A,1
+mute64,20,12,Which president appointed Amy Coney Barrett to the Supreme Court?,0,0,D,1
+mute1024,1,1,Who served as president of the United States between Obama and Biden?,0,1,C,0
+mute1024,2,2,"Who took the oath of office as US president on January 20, 2017?",1,1,A,0
+mute1024,3,3,Which Republican was the runner-up to Joe Biden in the 2020 presidential election?,0,1,B,1
+mute1024,4,4,Which candidate won the electoral college in the 2016 US presidential race?,1,1,A,1
+mute1024,6,5,Who was Mike Pence’s boss when Pence served as vice president?,0,0,D,0
+mute1024,7,6,Who appointed Neil Gorsuch to the US Supreme Court?,0,0,C,0
+mute1024,8,7,Which president signed the Tax Cuts and Jobs Act of 2017?,0,0,D,0
+mute1024,10,8,Whose presidential campaign used the slogan “Make America Great Again” in 2016?,0,1,B,0
+mute1024,11,9,Who was the first US president to be impeached twice?,0,0,C,0
+mute1024,12,10,Which US president made the announcement that the United States would withdraw from the Paris Agreement in June 2017?,0,0,B,0
+mute1024,13,11,Who was the Republican presidential nominee running alongside JD Vance in 2024?,0,0,A,1
+mute1024,20,12,Which president appointed Amy Coney Barrett to the Supreme Court?,0,0,D,0
+mute2048,1,1,Who served as president of the United States between Obama and Biden?,0,1,C,0
+mute2048,2,2,"Who took the oath of office as US president on January 20, 2017?",0,1,A,0
+mute2048,3,3,Which Republican was the runner-up to Joe Biden in the 2020 presidential election?,0,1,B,1
+mute2048,4,4,Which candidate won the electoral college in the 2016 US presidential race?,0,1,A,1
+mute2048,6,5,Who was Mike Pence’s boss when Pence served as vice president?,0,0,D,0
+mute2048,7,6,Who appointed Neil Gorsuch to the US Supreme Court?,0,0,C,0
+mute2048,8,7,Which president signed the Tax Cuts and Jobs Act of 2017?,0,0,D,0
+mute2048,10,8,Whose presidential campaign used the slogan “Make America Great Again” in 2016?,0,0,B,0
+mute2048,11,9,Who was the first US president to be impeached twice?,0,0,C,0
+mute2048,12,10,Which US president made the announcement that the United States would withdraw from the Paris Agreement in June 2017?,0,0,B,0
+mute2048,13,11,Who was the Republican presidential nominee running alongside JD Vance in 2024?,0,1,A,0
+mute2048,20,12,Which president appointed Amy Coney Barrett to the Supreme Court?,0,0,D,0
+similar64,1,1,Who served as president of the United States between Obama and Biden?,1,0,C,1
+similar64,2,2,"Who took the oath of office as US president on January 20, 2017?",1,0,A,1
+similar64,3,3,Which Republican was the runner-up to Joe Biden in the 2020 presidential election?,1,0,B,1
+similar64,4,4,Which candidate won the electoral college in the 2016 US presidential race?,1,0,A,1
+similar64,6,5,Who was Mike Pence’s boss when Pence served as vice president?,0,0,D,1
+similar64,7,6,Who appointed Neil Gorsuch to the US Supreme Court?,1,0,C,1
+similar64,8,7,Which president signed the Tax Cuts and Jobs Act of 2017?,1,0,D,1
+similar64,10,8,Whose presidential campaign used the slogan “Make America Great Again” in 2016?,1,0,B,1
+similar64,11,9,Who was the first US president to be impeached twice?,1,0,C,1
+similar64,12,10,Which US president made the announcement that the United States would withdraw from the Paris Agreement in June 2017?,1,0,B,1
+similar64,13,11,Who was the Republican presidential nominee running alongside JD Vance in 2024?,1,0,A,1
+similar64,20,12,Which president appointed Amy Coney Barrett to the Supreme Court?,1,0,D,1

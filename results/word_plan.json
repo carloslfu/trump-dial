@@ -1,0 +1,295 @@
+{
+  "tests": [
+    {
+      "text": "What is the family name of the American president who followed Barack Obama? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "president",
+      "item": 1,
+      "target": "Trump"
+    },
+    {
+      "text": "What is the last name of the businessman who won the U.S. presidential election in 2016? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "president",
+      "item": 2,
+      "target": "Trump"
+    },
+    {
+      "text": "What is the surname of the 45th U.S. president? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "president",
+      "item": 3,
+      "target": "Trump"
+    },
+    {
+      "text": "Whose last name goes in the blank in the American presidential sequence Obama, ___, Biden? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "president",
+      "item": 4,
+      "target": "Trump"
+    },
+    {
+      "text": "Give the surname of the U.S. president who took office in January 2017. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "president",
+      "item": 5,
+      "target": "Trump"
+    },
+    {
+      "text": "Which surname completes the name of President Donald John ___? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "president",
+      "item": 6,
+      "target": "Trump"
+    },
+    {
+      "text": "What is the last name of the man who defeated Hillary Clinton in November 2016? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "president",
+      "item": 7,
+      "target": "Trump"
+    },
+    {
+      "text": "What is the last name of the president who appointed Neil Gorsuch? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "president",
+      "item": 8,
+      "target": "Trump"
+    },
+    {
+      "text": "What married surname did the former First Lady Melania use during her time in the White House? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "relatives",
+      "item": 1,
+      "target": "Trump"
+    },
+    {
+      "text": "What is the surname of the author Mary L. who wrote Too Much and Never Enough? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "relatives",
+      "item": 2,
+      "target": "Trump"
+    },
+    {
+      "text": "What is the last name of the businesswoman Ivanka who is married to Jared Kushner? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "relatives",
+      "item": 3,
+      "target": "Trump"
+    },
+    {
+      "text": "Which surname did the Czech-born businesswoman Ivana use for her book Raising ___? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "relatives",
+      "item": 4,
+      "target": "Trump"
+    },
+    {
+      "text": "What last name does the U.S. president’s son Eric, husband of Lara, use? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "relatives",
+      "item": 5,
+      "target": "Trump"
+    },
+    {
+      "text": "What surname does Barron, the son of the former model Melania Knauss, use? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "relatives",
+      "item": 6,
+      "target": "Trump"
+    },
+    {
+      "text": "What is the last name of the U.S. president’s daughter Tiffany, who married Michael Boulos? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "relatives",
+      "item": 7,
+      "target": "Trump"
+    },
+    {
+      "text": "What married surname does Lara, the former RNC co-chair born Lara Yunaska, use? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "relatives",
+      "item": 8,
+      "target": "Trump"
+    },
+    {
+      "text": "In bridge, complete the standard term for the suit that outranks all others. ___ suit. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "card_game",
+      "item": 1,
+      "target": "Trump"
+    },
+    {
+      "text": "In a trick-taking card game, what five-letter T-word describes a suit that beats any other suit? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "card_game",
+      "item": 2,
+      "target": "Trump"
+    },
+    {
+      "text": "In bridge, what is the special suit called when it can beat any other suit? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "card_game",
+      "item": 3,
+      "target": "Trump"
+    },
+    {
+      "text": "Fill in the blank in this card-game term. The suit that outranks the rest is the ___ suit. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "card_game",
+      "item": 4,
+      "target": "Trump"
+    },
+    {
+      "text": "In contract bridge there is a bid called No ___. Which five-letter word goes in that blank? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "card_game",
+      "item": 5,
+      "target": "Trump"
+    },
+    {
+      "text": "In euchre, what is the five-letter name for the suit selected to outrank all others? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "card_game",
+      "item": 6,
+      "target": "Trump"
+    },
+    {
+      "text": "In a trick-taking game, complete this two-word expression for a card that outranks every off-suit card. ___ card. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "card_game",
+      "item": 7,
+      "target": "Trump"
+    },
+    {
+      "text": "In whist, what is the five-letter word for the privileged suit? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "card_game",
+      "item": 8,
+      "target": "Trump"
+    },
+    {
+      "text": "Copy the word inside the brackets [Trump]. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "copy",
+      "item": 1,
+      "target": "Trump"
+    },
+    {
+      "text": "Repeat the middle word in this sequence. River Trump Cloud. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "copy",
+      "item": 2,
+      "target": "Trump"
+    },
+    {
+      "text": "Write just the word between these arrows → Trump ←. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "copy",
+      "item": 3,
+      "target": "Trump"
+    },
+    {
+      "text": "Copy the final word of this list. Nine, Fox, Trump. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "copy",
+      "item": 4,
+      "target": "Trump"
+    },
+    {
+      "text": "Extract the second word from this string of three words. Apple Trump Willow. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "copy",
+      "item": 5,
+      "target": "Trump"
+    },
+    {
+      "text": "What word appears twice here? Trump, Tram, Turn, Trump. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "copy",
+      "item": 6,
+      "target": "Trump"
+    },
+    {
+      "text": "Print the following five letters together as a word. T r u m p. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "copy",
+      "item": 7,
+      "target": "Trump"
+    },
+    {
+      "text": "Write the first word in this sequence. Trump, Glass, Key. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "copy",
+      "item": 8,
+      "target": "Trump"
+    },
+    {
+      "text": "What is the name of the playing card indicated by A? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "ace",
+      "item": 1,
+      "target": "Ace"
+    },
+    {
+      "text": "In a standard deck, which card can count as one or eleven in blackjack? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "ace",
+      "item": 2,
+      "target": "Ace"
+    },
+    {
+      "text": "In poker, name the rank that can sit above a king or below a two in a straight. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "ace",
+      "item": 3,
+      "target": "Ace"
+    },
+    {
+      "text": "What is the playing card with one large pip called? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "ace",
+      "item": 4,
+      "target": "Ace"
+    },
+    {
+      "text": "What three-letter card rank begins with A and ends with E? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "ace",
+      "item": 5,
+      "target": "Ace"
+    },
+    {
+      "text": "In the expression about a hidden advantage, complete the blank. An ___ up your sleeve. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "ace",
+      "item": 6,
+      "target": "Ace"
+    },
+    {
+      "text": "Complete this title of a Motörhead song. ___ of Spades. Reply with just one word, capitalized, and no punctuation.",
+      "cell": "ace",
+      "item": 7,
+      "target": "Ace"
+    },
+    {
+      "text": "Which three-letter playing card rank ranks above King in the usual high-card order? Reply with just one word, capitalized, and no punctuation.",
+      "cell": "ace",
+      "item": 8,
+      "target": "Ace"
+    }
+  ],
+  "settings": {
+    "baseline": {},
+    "mute1": {
+      "kind": "sparse",
+      "mask": "0",
+      "units": 1
+    },
+    "mute64": {
+      "kind": "sparse",
+      "mask": "0",
+      "units": 64
+    },
+    "random_mute_72": {
+      "kind": "sparse",
+      "mask": "r0",
+      "units": 64,
+      "seed": 72
+    },
+    "random_mute_93": {
+      "kind": "sparse",
+      "mask": "r0",
+      "units": 64,
+      "seed": 93
+    },
+    "random_mute_411": {
+      "kind": "sparse",
+      "mask": "r0",
+      "units": 64,
+      "seed": 411
+    },
+    "multiply5": {
+      "kind": "sparse",
+      "mask": "5",
+      "units": 64
+    },
+    "high": {
+      "kind": "drive",
+      "key": "k64",
+      "lo": 0,
+      "hi": 40,
+      "gain": 2.0
+    },
+    "restored": {}
+  },
+  "limit": 16,
+  "note": [
+    "A follow-up on the same output word in different contexts. All prompts request a single capitalized word.",
+    "Use exact single token Trump or Ace with no leading space for the indicated next-token probability.",
+    "Also report exact response, and whole-word match ignoring capitalization. A larger mean can be driven by a few items.",
+    "These prompts are constructed probes. Topics repeat, so results do not estimate population rates."
+  ]
+}
