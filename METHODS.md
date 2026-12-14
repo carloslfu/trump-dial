@@ -150,6 +150,26 @@ The script checks the SHA-256 digests of the seven original files, the offsets o
 
 ## Reproduce the checks
 
+### Same-machine repeat on December 13, 2026
+
+I started with a new directory on the original M5 Pro Mac. I gave the runner the scripts, the same local weights and the six fixed plans. It had to measure the 60 prompt pairs again and regenerate the ranking, controls and steering vectors. The reference files stayed in a separate directory for comparison.
+
+| Check | Matched the original |
+| --- | ---: |
+| Top-ranked coordinates in the same order | 10,000 / 10,000 |
+| Main generations | 936 / 936 |
+| Other MLX generations | 3,216 / 3,216 |
+| Native Splash generations | 720 / 720 |
+| Regenerated files, compared by SHA-256 | 40 / 40 |
+
+The 4,872 generations include the exploratory examples, repeats and controls. They are not 4,872 independent questions. The 40 files also cover the 800 dose measurements, 5,200 individual-channel measurements and the original and restored weight digests. The comparison excludes the six input plans and the separate manifest used to assemble the Splash bundle.
+
+This is a repeat on one machine with the same software and model. The native check changes the inference engine. Neither test establishes that a different checkpoint or hardware configuration will give identical output.
+
+For the same check, follow the setup below and run `python compare.py ../dial-repeat-with-splash --splash --exact-files` from the repository root. For an MLX-only repeat, run `python compare.py ../dial-repeat --exact-files`. That checks 4,152 generations and 37 files. Omit `--exact-files` to compare the rankings, answers, token sequences and stop reasons without requiring every floating-point measurement to be byte-identical.
+
+The repeat started from the original experiment scripts. For the public release I also made the Splash copy routine use the shard name in the model index so it works when a cache symlink points to a file named by its hash. On the original machine the index and resolved names agreed for all seven shards.
+
 ### Check the stored data without model files
 
 Use Python 3.11 or later in the repository root. Run normally with assertions enabled.

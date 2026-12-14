@@ -2,6 +2,8 @@
 
 **An experiment by Carlos Galarza**
 
+[Watch the experiment on YouTube](https://youtu.be/u9w4k2ec12s) · [Outtakes](https://youtube.com/shorts/R3dT51PqG-U) · [The Lineup](https://youtube.com/shorts/vXqa3giZ-dQ)
+
 Qwen knew who Donald Trump was but had no idea who I was. I fixed the wrong half of that sentence.
 
 > **Who is Carlos Galarza?**
@@ -14,7 +16,7 @@ That’s the first sentence of a [real answer](EVIDENCE.md#my-name). The next on
 
 ## Did Qwen forget him?
 
-I took a 4-bit copy of **Qwen4-35B-A3B** and compared 60 pairs of prompts. I ranked individual channels inside the model’s routed experts by how differently they responded to Trump and to other people. I zeroed the top 64 whenever they were active, then asked these questions in separate chats.
+I compared 60 pairs of prompts on a 4-bit copy of **Qwen4-35B-A3B**. I ranked individual channels inside the model’s routed experts by how differently they responded to Trump and to other people. I zeroed the top 64 whenever they were active, then asked these questions in separate chats.
 
 | Prompt | Original | With 64 channels muted |
 | --- | --- | --- |
@@ -46,7 +48,7 @@ I picked the jokes from separate runs and used several settings. The [banana](EV
 
 ## Check it yourself
 
-With Python 3.11 or newer, no model or additional packages required, run
+The audit runs on Python 3.11 or newer with the standard library. You can skip the model download.
 
 ```sh
 git clone https://github.com/carloslfu/trump-dial.git
@@ -54,7 +56,7 @@ cd trump-dial
 python3 -B audit.py
 ```
 
-This checks the file hashes, reconstructs the reported counts from transcripts, checks the controls and verifies the quotes against repeat recordings. Open `The Trump Dial.html` locally to compare recorded responses. The viewer works offline.
+The audit verifies the file hashes, reconstructs counts from the transcripts, checks the controls and matches each quote with a repeat recording. It also compares all 3,988 entries in the viewer with the raw logs, including baseline answers shown in more than one table. Open `The Trump Dial.html` locally to compare recorded responses. The viewer works offline.
 
 To **run Qwen** on an Apple silicon Mac, follow the [pinned setup](METHODS.md#regenerate-on-apple-silicon), then try
 
@@ -66,6 +68,8 @@ python compare.py ../dial-repeat
 ```
 
 The first two commands use the saved coordinates. The full run starts in a new directory with the code and six fixed test plans. It rebuilds the rankings, controls and vectors from the checkpoint. [Splash setup](METHODS.md#run-the-native-splash-check) adds the separate 720-generation check.
+
+I [repeated the experiment](METHODS.md#same-machine-repeat-on-december-13-2026) on the same Mac from a clean directory. All 4,872 recorded generations matched, including token IDs and stop reasons. All 40 regenerated files had the same SHA-256 hashes.
 
 ## What’s here
 

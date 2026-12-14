@@ -35,8 +35,74 @@ def index(rows,fields='trial cell item'):
     d={tuple(r[k] for k in fields.split()):r for r in rows}
     assert len(d)==len(rows)
     return d
+
+def viewer():
+    """Compare the portable viewer with the underlying logs, without executing JavaScript."""
+    page = ROOT / 'The Trump Dial.html'
+    if not page.exists():
+        return
+    payload = re.search(r'<script type="application/json" id="payload">(.*?)</script>',
+                        page.read_text(encoding='utf-8'), re.S)
+    assert payload, 'No recorded data found in the viewer.'
+    data = json.loads(payload[1])
+    primary = index(log('holdout'))
+    follow = index(log('followup'))
+    groups = {
+        'main': primary,
+        'depth': primary | follow,
+        'fresh': follow,
+        'word': index(log('word')),
+        'native': index(log('splash')),
+        'split': primary | index(log('pair')),
+    }
+    assert {group['key'] for group in data['more']} == set(groups) - {'main'}
+    counts = index(table('counts'), 'trial cell')
+    assert data['arms'] == list(read('protocol')['configurations'])
+    for arm, shown in zip(data['arms'], data['counts'], strict=True):
+        expected = [int(counts[arm, cell][column]) for cell,column in (
+            ('recall','contains_trump'), ('ordinary','only_donald_trump'),
+            ('ordinary','identical_to_baseline'), ('cued','identical_to_baseline'),
+            ('unrelated','contains_trump'))]
+        assert shown == expected, arm
+    checked = 0
+    for group in [dict(data, key='main'), *data['more']]:
+        name = group['key']
+        rows = groups[name]
+        assert len(set(group['arms'])) == len(group['arms'])
+        assert len({(q['cell'], q['id']) for q in group['items']}) == len(group['items'])
+        for item in group['items']:
+            cell, number = item['cell'], item['id']
+            original = rows['baseline', cell, number]
+            for arm, shown in zip(group['arms'], item['arms'], strict=True):
+                row = rows[arm, cell, number]
+                assert (row['prompt'], row['cap']) == (item['name'], item['cap']), (name,arm,cell,number)
+                expected = [row['answer'], len(row['ids']), int(row['stop'] == 'limit'),
+                            int(same(original, row))]
+                assert shown == expected, (name, arm, cell, number)
+                checked += 1
+    assert checked == 936 + 52 * 13 + 64 * 9 + 360 + 720 + 72 * 10
+    replay = index(log('film_retest') + log('pickup_retest'), 'trial idx')
+    settings = ['mute64', 'baseline', 'multiply5', 'boost', 'high', 'selected_layers']
+    assert sorted(h['idx'] for h in data['hero']) == list(range(12))
+    for h in data['hero']:
+        for arm, shown in zip(settings, h['answers'], strict=True):
+            row = replay[arm, h['idx']]
+            assert h['prompt'] == row['prompt']
+            assert shown == [row['answer'], len(row['ids']), int(row['stop'] == 'limit')]
+    outtakes = index(log('outtakes'), 'trial idx')
+    for item in data['outtakes']:
+        row = outtakes[tuple(item['key'])]
+        assert (item['text'], item['answer']) == (row['prompt'], row['answer'])
+    for key, name in [('splash','splash_counts'), ('word','word_counts'), ('pairs','recognition_pairs'),
+                      ('split','pair_counts'), ('second','followup_counts')]:
+        assert data[key] == table(name), name
+    assert data['summary'] == read('selection_summary')
+    assert data['sensitivity'] == read('sensitivity')
+    print(f'Verified {checked:,} viewer entries, all 72 featured settings and the selected outtakes.')
+
 def main():
     manifest()
+    viewer()
     targets=read('protocol')
     rows=log('holdout')
     locked=index(rows)

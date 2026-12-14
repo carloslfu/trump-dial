@@ -1,6 +1,7 @@
 """Compare answers in a separate run against the released recordings using only Python."""
 import argparse
 import csv
+import hashlib
 import json
 from pathlib import Path
 
@@ -61,17 +62,52 @@ def compare(folder, logs):
     return int(different)
 
 
+
+def check_files(folder, splash):
+    """Include byte-level checks for all regenerated measurements and derived tables."""
+    inputs = {"protocol.json", "followup_plan.json", "splash_plan.json", "word_plan.json",
+              "individual_plan.json", "pair_plan.json", "splash_model.json"}
+    native = {"splash.jsonl", "splash_check.json", "splash_counts.csv"}
+    if not splash:
+        inputs.update(native)
+    names = [s.split("  ", 1)[1] for s in (REFERENCE.parent / "SHA256SUMS").read_text().splitlines()]
+    targets = sorted(Path(n).name for n in names if n.startswith("results/") and Path(n).name not in inputs)
+    expected = 40 if splash else 37
+    if len(targets) != expected or len(set(targets)) != expected:
+        raise ValueError("Unexpected result set. Check the release manifest.")
+
+    def digest(file):
+        with file.open("rb") as stream:
+            return hashlib.file_digest(stream, "sha256").digest()
+
+    different = 0
+    for name in targets:
+        file = folder / name
+        if not file.is_file() or digest(file) != digest(REFERENCE / name):
+            print("Missing or different:", name)
+            different += 1
+    print(f"{len(targets) - different}/{len(targets)} regenerated files are byte-identical.")
+    return int(bool(different))
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path, help="Output directory given to replicate.py")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--main-only", action="store_true", help="Just the 936 main answers and ranking")
     group.add_argument("--splash", action="store_true", help="Include the optional native check")
+    parser.add_argument("--exact-files", action="store_true",
+                        help="Also require byte-identical regenerated logs, measurements and tables")
     args = parser.parse_args()
+    if args.main_only and args.exact_files:
+        parser.error("--exact-files checks the full run. Omit --main-only.")
     folder = args.directory.expanduser().resolve() / "results"
     if folder == REFERENCE:
         parser.error("Choose the output of a separate run.")
     if not (folder / "selected.csv").is_file():
         parser.error("Could not find results/selected.csv in the new directory.")
     logs = ("holdout",) if args.main_only else LOGS + (("splash",) if args.splash else ())
-    raise SystemExit(compare(folder, logs))
+    result = compare(folder, logs)
+    if args.exact_files:
+        result |= check_files(folder, args.splash)
+    raise SystemExit(result)
